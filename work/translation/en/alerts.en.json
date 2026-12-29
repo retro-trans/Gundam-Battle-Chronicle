@@ -1,0 +1,464 @@
+[
+  {
+    "id": "w2d_chmak_name_06.gim",
+    "en": "Kana",
+    "style": "keyboard",
+    "hash": "baf00ea60f8dbd990104fd788c91602f1dfa5b70"
+  },
+  {
+    "id": "w2d_chmak_name_07.gim",
+    "en": "Hira",
+    "style": "keyboard",
+    "hash": "2e0f2103b41605a803e91581ee42082b48c0d94f"
+  },
+  {
+    "id": "w2d_chmak_name_08.gim",
+    "en": "ABC",
+    "style": "keyboard",
+    "hash": "1a9d2b5a264e6cf5a7c8f232245d43184ea2c5b5"
+  },
+  {
+    "id": "w2d_chmak_name_09.gim",
+    "en": "Other",
+    "style": "keyboard",
+    "hash": "8618b4d603674335990c9b574e9d65a4e7c77933"
+  },
+  {
+    "id": "w2d_chmak_name_10.gim",
+    "en": "Confirm",
+    "style": "keyboard",
+    "hash": "f9b918bca3b8d19954fa7defd9f34230cc444e73"
+  },
+  {
+    "id": "w2d_chmak_name_11.gim",
+    "en": "Kana",
+    "style": "keyboard",
+    "hash": "df0dae12439e45a4f2f84793b18754e1305c3ef1"
+  },
+  {
+    "id": "w2d_chmak_name_12.gim",
+    "en": "Hira",
+    "style": "keyboard",
+    "hash": "7dc92704f38b06f6cea26b68f22897e3b5e6f2ad"
+  },
+  {
+    "id": "w2d_chmak_name_13.gim",
+    "en": "ABC",
+    "style": "keyboard",
+    "hash": "3d63f9ecd6686e74aee41322352799a458d09d81"
+  },
+  {
+    "id": "w2d_chmak_name_14.gim",
+    "en": "Other",
+    "style": "keyboard",
+    "hash": "b1f3579eb7376b420cd2828960ded54513ba9df9"
+  },
+  {
+    "id": "2d_rat_03.gim",
+    "en": "ENEMY INBOUND",
+    "style": "red",
+    "hash": "e1d3404c247339e31d5ee00269ef36922aaeca90"
+  },
+  {
+    "id": "2d_rat_05.gim",
+    "en": "ENEMY ACE",
+    "style": "red",
+    "hash": "ff823031d28eb534c7a34ebef6a352e558d8889b"
+  },
+  {
+    "id": "2d_rat_07.gim",
+    "en": "ALLY DAMAGED",
+    "style": "red",
+    "hash": "2ba4dcec4befe47b29375b19dd089d74620b880d"
+  },
+  {
+    "id": "2d_rat_09.gim",
+    "en": "ALLY CRITICAL",
+    "style": "red",
+    "hash": "e940dc82cb1fac8e1b6ece0843933c0645210748"
+  },
+  {
+    "id": "2d_rat_11.gim",
+    "en": "TARGET MOVING",
+    "style": "red",
+    "hash": "af9223248d5f4bc52a38e8a2281da3917e826644"
+  },
+  {
+    "id": "2d_rat_13.gim",
+    "en": "TARGET ESCAPING",
+    "style": "red",
+    "hash": "90b5674bae71b585b20237bdfd47d242fa4b6f20"
+  },
+  {
+    "id": "2d_rat_15.gim",
+    "en": "TARGET INBOUND",
+    "style": "red",
+    "hash": "be4b1650aeda2b2bf90908d90474f7a61ebca034"
+  },
+  {
+    "id": "2d_rat_17.gim",
+    "en": "LEFT",
+    "style": "red",
+    "hash": "aa350fd4dde904b2691efa20550060e3425b9065"
+  },
+  {
+    "id": "2d_rat_18.gim",
+    "en": "MIN",
+    "style": "red",
+    "hash": "559f1531dde18674e45aad40cf4752481ef9f627"
+  },
+  {
+    "id": "2d_rat_21.gim",
+    "en": "ALERT",
+    "style": "red",
+    "hash": "1e5b05573e24f8792ec18d3d4418a41e4eac49b7"
+  },
+  {
+    "id": "2d_rat_43.gim",
+    "en": "NEW OBJECTIVE",
+    "style": "red",
+    "hash": "43428c7e3710ae5487fccbbdfb128cf63f28115f"
+  },
+  {
+    "id": "2d_rat_45.gim",
+    "en": "MISSION FAILED",
+    "style": "red",
+    "hash": "deac417979c79adc114dd7928d9e416f6e7d8230"
+  },
+  {
+    "id": "2d_rat_47.gim",
+    "en": "TRAINING FAILED",
+    "style": "red",
+    "hash": "c0b6f999e6f23ee1cdd9eb3817eae833f3bda076"
+  },
+  {
+    "id": "2d_rat_67.gim",
+    "en": "TARGET ESCAPED",
+    "style": "red",
+    "hash": "d8b7467ada65381b36b0e1ad1dfc0265a8e8d109"
+  },
+  {
+    "id": "2d_rat_69.gim",
+    "en": "ALLY DESTROYED",
+    "style": "red",
+    "hash": "d9626bc5b2c492470dbdd530c7fb534e2ff335bb"
+  },
+  {
+    "id": "2d_rat_23.gim",
+    "en": "DEFEND ALLY",
+    "style": "yellow",
+    "hash": "15c89139f87e19391f98020ffdb41beda9465a09"
+  },
+  {
+    "id": "2d_rat_25.gim",
+    "en": "ALLIES ARRIVE",
+    "style": "yellow",
+    "hash": "f22463da8ad0efd3a05063d226c94bd03bb8bef8"
+  },
+  {
+    "id": "2d_rat_27.gim",
+    "en": "LEFT",
+    "style": "yellow",
+    "hash": "c3abce476712712d4915afcdacdd25ffc552c4d3"
+  },
+  {
+    "id": "2d_rat_28.gim",
+    "en": "TARGETS",
+    "style": "yellow",
+    "hash": "8fa654e61e78233707e5a78a230baeb9d8d0903e"
+  },
+  {
+    "id": "2d_rat_30.gim",
+    "en": "MIN",
+    "style": "yellow",
+    "hash": "95926b90ff3157239e94e614db6b65809a12daae"
+  },
+  {
+    "id": "2d_rat_31.gim",
+    "en": "TARGET DAMAGED",
+    "style": "yellow",
+    "hash": "12436513e1350b677c7fec1185f3d5da940f8e62"
+  },
+  {
+    "id": "2d_rat_33.gim",
+    "en": "TARGET CRITICAL",
+    "style": "yellow",
+    "hash": "3707d1d4d158b1d2977f887bacfc0fb58ef6ba61"
+  },
+  {
+    "id": "2d_rat_35.gim",
+    "en": "ALLY MOVING",
+    "style": "yellow",
+    "hash": "65e04ca0d43441f8c824c244b7cc24b29141aebe"
+  },
+  {
+    "id": "2d_rat_37.gim",
+    "en": "ALLY NEAR EXIT",
+    "style": "yellow",
+    "hash": "ddf070d6972b5c51f111217a6fccb17f1529f7d4"
+  },
+  {
+    "id": "2d_rat_39.gim",
+    "en": "ALLY DOWN",
+    "style": "yellow",
+    "hash": "485a9e03657313b79f8f86b4eb6f4f8853656d64"
+  },
+  {
+    "id": "2d_rat_41.gim",
+    "en": "SEC",
+    "style": "yellow",
+    "hash": "c37e247196288360111b7986115a56c2c7a48ded"
+  },
+  {
+    "id": "2d_rat_65.gim",
+    "en": "DESTINATION",
+    "style": "yellow",
+    "hash": "d18bcf2d54d8bd09ccd14927c027181354fef41b"
+  },
+  {
+    "id": "2d_rat_49.gim",
+    "en": "MISSION CLEAR",
+    "style": "success",
+    "hash": "1e82483c817709f92f3eed4422b7697f6807b33c"
+  },
+  {
+    "id": "2d_rat_51.gim",
+    "en": "TRAINING CLEAR",
+    "style": "success",
+    "hash": "34e588f7d84c0084f2e21e0d5816df448b1fe03c"
+  },
+  {
+    "id": "2d_rat_55.gim",
+    "en": "NEXT MISSION",
+    "style": "success",
+    "hash": "98af1421588ea1a3d6bba5c84e8955f95d128d66"
+  },
+  {
+    "id": "2d_rat_58.gim",
+    "en": "NEXT BATTLE",
+    "style": "success",
+    "hash": "1566bcb411ab4228e2e09db0fbc0bd770afd004d"
+  },
+  {
+    "id": "2d_rat_71.gim",
+    "en": "ACE DOWN",
+    "style": "success",
+    "hash": "39a174cb7d3c49807e772ea5bfe56416968ee25c"
+  },
+  {
+    "id": "2d_rat_73.gim",
+    "en": "TARGET DOWN",
+    "style": "success",
+    "hash": "1bca723b326fed83601cf011869b7217b2b43a08"
+  },
+  {
+    "id": "2d_rat_75.gim",
+    "en": "ALLY ESCAPED",
+    "style": "success",
+    "hash": "40413eddc233d4f722d4c3693821de20c4d1fccf"
+  },
+  {
+    "id": "2d_rat_53.gim",
+    "en": "RE",
+    "style": "banner",
+    "hash": "9fb1dcb13dc9316c65aeccee02a5d9f57b204ef4"
+  },
+  {
+    "id": "2d_rat_54.gim",
+    "en": "TRY",
+    "style": "banner",
+    "hash": "37f1dd24f210cc40f8259b14ee7c7d7c464dcd30"
+  },
+  {
+    "id": "2d_rat_56.gim",
+    "en": "GO",
+    "style": "banner",
+    "hash": "d58a419880d42c07877ee0402ff15dc6cf898fb8"
+  },
+  {
+    "id": "2d_rat_57.gim",
+    "en": "ON",
+    "style": "banner",
+    "hash": "a2e3151db97eaaceda3213bdeb7b29b500694891"
+  },
+  {
+    "id": "2d_rat_04.gim",
+    "en": "Contact!",
+    "style": "outlined",
+    "hash": "944fb5779279564bde99b7d0177f5d9456b9a20d"
+  },
+  {
+    "id": "2d_rat_06.gim",
+    "en": "Enemy ace",
+    "style": "outlined",
+    "hash": "a4ce3ed3b8f24a83a6b05d01d11e576e0a987071"
+  },
+  {
+    "id": "2d_rat_08.gim",
+    "en": "Ally damaged",
+    "style": "outlined",
+    "hash": "3bce5631f5a0ec3266407afe3ea0f18074998981"
+  },
+  {
+    "id": "2d_rat_10.gim",
+    "en": "Ally critical",
+    "style": "outlined",
+    "hash": "c05b58f2720f10f0c6626c1af50d493a95cae8da"
+  },
+  {
+    "id": "2d_rat_12.gim",
+    "en": "Target moving",
+    "style": "outlined",
+    "hash": "fb9c91b1f97d3aaabdab85f7c189fbf2d471b03b"
+  },
+  {
+    "id": "2d_rat_14.gim",
+    "en": "Target escaping",
+    "style": "outlined",
+    "hash": "36b4ab88cea2b0e6f92a99e42fd13088e139302f"
+  },
+  {
+    "id": "2d_rat_16.gim",
+    "en": "Target inbound",
+    "style": "outlined",
+    "hash": "dd474fdeba255c6f640cef6273c0e8e7e97c7932"
+  },
+  {
+    "id": "2d_rat_19.gim",
+    "en": "Left",
+    "style": "outlined",
+    "hash": "71e5fec6dc3e0d725d39dc0c1f2fc52587a37331"
+  },
+  {
+    "id": "2d_rat_20.gim",
+    "en": "m",
+    "style": "outlined",
+    "hash": "7722673db1b98493fb9bad9c8d77cbdcf4de78a9"
+  },
+  {
+    "id": "2d_rat_22.gim",
+    "en": "Alert",
+    "style": "outlined",
+    "hash": "1b98425984da6a7ad82a677a7e252805df9fd428"
+  },
+  {
+    "id": "2d_rat_24.gim",
+    "en": "Protect ally",
+    "style": "outlined",
+    "hash": "71385c10f6e25332a7a3d22fd1a73842a81c4b3d"
+  },
+  {
+    "id": "2d_rat_26.gim",
+    "en": "Allies in",
+    "style": "outlined",
+    "hash": "e9d6b99bb5e36907f428b7a8bd24cf22f0c2a6a1"
+  },
+  {
+    "id": "2d_rat_29.gim",
+    "en": "#",
+    "style": "outlined",
+    "hash": "579d0f9b95552a5988665a79d7faddf33a26b0c4"
+  },
+  {
+    "id": "2d_rat_32.gim",
+    "en": "Damaged",
+    "style": "outlined",
+    "hash": "96e00dc247499f6237b0c883bdbed75010ba96c1"
+  },
+  {
+    "id": "2d_rat_34.gim",
+    "en": "Near destruction",
+    "style": "outlined",
+    "hash": "16d8df39d08f66c042cd578f0288ed86b903e747"
+  },
+  {
+    "id": "2d_rat_36.gim",
+    "en": "Ally moving",
+    "style": "outlined",
+    "hash": "33dae2bd78b0b15288c50987fe4afa1f2c1fd8b3"
+  },
+  {
+    "id": "2d_rat_38.gim",
+    "en": "Ally near exit",
+    "style": "outlined",
+    "hash": "deb4c301af8560e7c0762cf2243f2624a6b21a90"
+  },
+  {
+    "id": "2d_rat_40.gim",
+    "en": "Ally down",
+    "style": "outlined",
+    "hash": "5584ced72482084cca1d68aa3a9e58fa9346b60e"
+  },
+  {
+    "id": "2d_rat_42.gim",
+    "en": "s",
+    "style": "outlined",
+    "hash": "937c126fe827f956d1a5f9f23ba263bbd136ff68"
+  },
+  {
+    "id": "2d_rat_44.gim",
+    "en": "New objective",
+    "style": "outlined",
+    "hash": "3e2303300aa4477cd7ff9980117cf883cfea7aa4"
+  },
+  {
+    "id": "2d_rat_46.gim",
+    "en": "Fail",
+    "style": "outlined",
+    "hash": "08cd58d6f2507d7b1cfedfb16f9a7fd915d6f2f5"
+  },
+  {
+    "id": "2d_rat_48.gim",
+    "en": "Failed",
+    "style": "outlined",
+    "hash": "82ab47d08c8a2a11e86691df58815214979677b5"
+  },
+  {
+    "id": "2d_rat_50.gim",
+    "en": "Win",
+    "style": "outlined",
+    "hash": "1c7c9a04be763faf44c75957c96d493bdb789845"
+  },
+  {
+    "id": "2d_rat_52.gim",
+    "en": "Pass",
+    "style": "outlined",
+    "hash": "95a9b7d7462f59e0bcd9e8494117e0d588be6455"
+  },
+  {
+    "id": "2d_rat_66.gim",
+    "en": "Goal",
+    "style": "outlined",
+    "hash": "b54e679dc4acc45f6205d8f306b37c8b6101dad4"
+  },
+  {
+    "id": "2d_rat_68.gim",
+    "en": "Escaped",
+    "style": "outlined",
+    "hash": "8ae25241777d1130fb42e38acb8fe2afef20a0d8"
+  },
+  {
+    "id": "2d_rat_70.gim",
+    "en": "Ally lost",
+    "style": "outlined",
+    "hash": "aa9607a7c8855d842a28a1cfa1a265899da0fca2"
+  },
+  {
+    "id": "2d_rat_72.gim",
+    "en": "Ace down",
+    "style": "outlined",
+    "hash": "a93e921e8d422567c68811ee40d7aaaf1c0f681d"
+  },
+  {
+    "id": "2d_rat_74.gim",
+    "en": "Target down",
+    "style": "outlined",
+    "hash": "29b04982b105d5f1659def221f2b04fc549611af"
+  },
+  {
+    "id": "2d_rat_76.gim",
+    "en": "Ally safe",
+    "style": "outlined",
+    "hash": "c5bd2fb7d888a7e145c6fb1c6d27681999558f6a"
+  }
+]

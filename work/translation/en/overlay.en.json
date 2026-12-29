@@ -1,0 +1,482 @@
+[
+  {
+    "id": "2d_opeps_00.gim",
+    "en": "Resume|Abort mission",
+    "style": "pause",
+    "hash": "73bae7b69d44c9b65c3c95d8b304add201d43806"
+  },
+  {
+    "id": "2d_sav_01.gim",
+    "en": "Play time",
+    "style": "outlined",
+    "hash": "2a92c41375eddfbc53f6e4a0ba808afc09c25b53"
+  },
+  {
+    "id": "2d_sav_02.gim",
+    "en": "Unlocks",
+    "style": "outlined",
+    "hash": "dfc4fc394a1465e2114e07e449c7877dc8b63abe"
+  },
+  {
+    "id": "2d_setng_10.gim",
+    "en": "SORTIE",
+    "style": "white",
+    "hash": "ca33fae88ccb8bf965625bf0d560dbe712009d70"
+  },
+  {
+    "id": "2d_setng_13.gim",
+    "en": "Unavailable",
+    "style": "outlined",
+    "hash": "a4cef3bd93ce094a2cd6a572f2b68517f82ec372"
+  },
+  {
+    "id": "2d_setng_21.gim",
+    "en": "No sortie",
+    "style": "outlined",
+    "hash": "686f35c6e91f4b0f89dcdb13c33e63cc5f259549"
+  },
+  {
+    "id": "2d_setng_25.gim",
+    "en": "Standby",
+    "style": "outlined",
+    "hash": "bc63756bec00bfb78642834d5cd16c227fc7e902"
+  },
+  {
+    "id": "m2d_brf_pause16.gim",
+    "en": "Options",
+    "style": "pause_item",
+    "hash": "7c33cb848d499d1e2ec8cbf8b62527a8f42433c0"
+  },
+  {
+    "id": "m2d_brf_pause17.gim",
+    "en": "Autosave",
+    "style": "pause_item",
+    "hash": "51a9fba8c50acff951be34b5408ae47be27d6d8a"
+  },
+  {
+    "id": "m2d_brf_pause08.gim",
+    "en": "Config",
+    "style": "pause_item",
+    "hash": "e1db23accb688da224eeea095516974d194bb6ff"
+  },
+  {
+    "id": "m2d_brf_pause09.gim",
+    "en": "Load",
+    "style": "pause_item",
+    "hash": "853623df84c15f582b3ffafe7944f723c1b05ef9"
+  },
+  {
+    "id": "m2d_brf_pause10.gim",
+    "en": "Save",
+    "style": "pause_item",
+    "hash": "30ee7a5f1d7c9e89951f24d345f0760074c514dc"
+  },
+  {
+    "id": "m2d_brf_pause11.gim",
+    "en": "Mission Select",
+    "style": "pause_item",
+    "hash": "4f73ebfdf91c19dcaa1ea608f2149a6a31d77d62"
+  },
+  {
+    "id": "m2d_brf_pause12.gim",
+    "en": "Setup",
+    "style": "pause_item",
+    "hash": "0a62d31b65b217361c1cdfb4e63d03f7c11bcec7"
+  },
+  {
+    "id": "m2d_brf_pause13.gim",
+    "en": "Briefing",
+    "style": "pause_item",
+    "hash": "1e9f6a2789b423b56342917b7c0c53f401381991"
+  },
+  {
+    "id": "m2d_brf_pause14.gim",
+    "en": "Records",
+    "style": "pause_item",
+    "hash": "14b69acabfe0d494079629f3cc1be6b8c4db6bce"
+  },
+  {
+    "id": "m2d_brf_pause15.gim",
+    "en": "Title Screen",
+    "style": "pause_item",
+    "hash": "57c27316339c0a0d6bf8dc2f01c4b7dcf3eec643"
+  },
+  {
+    "id": "m2d_pause07.gim",
+    "en": "Cockpit View",
+    "style": "pause_item",
+    "hash": "ab91ccbbc69ca0dde41437a584472663f20e4058"
+  },
+  {
+    "id": "m2d_pause08.gim",
+    "en": "Retry",
+    "style": "pause_item",
+    "hash": "22eb8aaa759332cc1c67d922a5fcf739070e8285"
+  },
+  {
+    "id": "m2d_pause09.gim",
+    "en": "Resume",
+    "style": "pause_item",
+    "hash": "6992e077fdf97cdb1130a63c2e0a3beba1f03f92"
+  },
+  {
+    "id": "m2d_pause10.gim",
+    "en": "Mission Select",
+    "style": "pause_item",
+    "hash": "70fbde3f05e7746b638b12614dcf203661779eab"
+  },
+  {
+    "id": "m2d_pause11.gim",
+    "en": "Setup",
+    "style": "pause_item",
+    "hash": "419695118d92dd91741bb689a614bf2419ddd699"
+  },
+  {
+    "id": "m2d_pause12.gim",
+    "en": "Briefing",
+    "style": "pause_item",
+    "hash": "b2544a03c20b4094a9bf81782e51131319acdb82"
+  },
+  {
+    "id": "m2d_pause13.gim",
+    "en": "Title Screen",
+    "style": "pause_item",
+    "hash": "954efe8a1c3335bfeeb5d7d18d21a2e6bf1341cb"
+  },
+  {
+    "id": "2d_apti_00.gim",
+    "en": "Space only",
+    "style": "green",
+    "hash": "05f5772cac057f149b9a5ae52fdcdc19a8a13287"
+  },
+  {
+    "id": "2d_apti_01.gim",
+    "en": "Sea only",
+    "style": "green",
+    "hash": "a5f39340c1b4049c8d5ad17d9708e637341258ad"
+  },
+  {
+    "id": "2d_apti_02.gim",
+    "en": "Land only",
+    "style": "green",
+    "hash": "81ce042e6954b7a5e7e853943cb49461bb9e82e7"
+  },
+  {
+    "id": "2d_apti_03.gim",
+    "en": "No NT",
+    "style": "green",
+    "hash": "1c14524e584fdde5b5107e2b9ab932eff3b5e5d7"
+  },
+  {
+    "id": "2d_apti_04.gim",
+    "en": "NT only",
+    "style": "green",
+    "hash": "6163c9b956cd8d6beef70a550acfe4a5759ffe60"
+  },
+  {
+    "id": "2d_apti_05.gim",
+    "en": "Newtype",
+    "style": "green",
+    "hash": "faa8fd4f90eae3cd0e26f652facf79737f775930"
+  },
+  {
+    "id": "2d_apti_06.gim",
+    "en": "Space / NT",
+    "style": "green",
+    "hash": "6846b4312161ecdf869b162ea3f42f6a54e91e81"
+  },
+  {
+    "id": "2d_apti_07.gim",
+    "en": "Land / NT",
+    "style": "green",
+    "hash": "e9a2b38eae5d14097c3cb30caebe64f66991a02e"
+  },
+  {
+    "id": "2d_apti_08.gim",
+    "en": "Land / No NT",
+    "style": "green",
+    "hash": "00a8a700f52e8b7531a32ffe532539c253d707ce"
+  },
+  {
+    "id": "2d_apti_09.gim",
+    "en": "Amphibious",
+    "style": "green",
+    "hash": "f095f2d6e91cce80f6aaf8b2aca90125a1066f6b"
+  },
+  {
+    "id": "m2d_vsrm_01.gim",
+    "en": "Create Room",
+    "style": null,
+    "hash": "4f7adb83ed41e98732e0fb43fd454099b82590cc"
+  },
+  {
+    "id": "m2d_vsrm_02.gim",
+    "en": "Room 1",
+    "style": null,
+    "hash": "63c03be18a9c34bcdc7562437a2c69b7cea2996c"
+  },
+  {
+    "id": "m2d_vsrm_03.gim",
+    "en": "Room 2",
+    "style": null,
+    "hash": "3a744ebc7d08de633bb9fb535242c2b8989f957f"
+  },
+  {
+    "id": "m2d_vsrm_04.gim",
+    "en": "Room 3",
+    "style": null,
+    "hash": "0b69b145a33b48d58eff78f1ce1d633a7608ec9b"
+  },
+  {
+    "id": "m2d_vsrm_05.gim",
+    "en": "Room 4",
+    "style": null,
+    "hash": "71d389be78312797071168993dc61d4be4cbb7c5"
+  },
+  {
+    "id": "m2d_vsrm_06.gim",
+    "en": "Room 5",
+    "style": null,
+    "hash": "0969f29917d017e7681f6e98b546fa23c2025dff"
+  },
+  {
+    "id": "m2d_vsrm_07.gim",
+    "en": "Room 6",
+    "style": null,
+    "hash": "293ff085d276d3b1c9b08fc1a8d3121da472119e"
+  },
+  {
+    "id": "me_ok.gim",
+    "en": "Yes",
+    "style": "choice",
+    "hash": "9dd892fad996db03c268010fa91cd1bdf702384c"
+  },
+  {
+    "id": "me_cancel.gim",
+    "en": "No",
+    "style": "choice",
+    "hash": "ee175a815921653e89fd4381764a15641ce120a5"
+  },
+  {
+    "id": "2d_ope_04.gim",
+    "en": "MIS",
+    "style": "operation_first",
+    "hash": "d64d2daba916b500246be3d5111bb0b93c67aea6"
+  },
+  {
+    "id": "2d_ope_05.gim",
+    "en": "SION",
+    "style": "operation_last",
+    "hash": "9bfd73ad1a53c66493c506583ca0b10832761eaf"
+  },
+  {
+    "id": "2d_ope_06.gim",
+    "en": "STA",
+    "style": "operation_first",
+    "hash": "5b559e24cd2fe5737a5eb32770855c25ede97026"
+  },
+  {
+    "id": "2d_ope_07.gim",
+    "en": "RT",
+    "style": "operation_last",
+    "hash": "0ae421f7a5e2c945c726aeb45cc33ef84d948f04"
+  },
+  {
+    "id": "2d_ope_09.gim",
+    "en": "CL",
+    "style": "operation_first",
+    "hash": "2ef547979db71e2cd09e16b206be2234270d3a97"
+  },
+  {
+    "id": "2d_ope_10.gim",
+    "en": "EAR",
+    "style": "operation_last",
+    "hash": "66b3f027da039c8c0d4c95b26e6b58d763db0703"
+  },
+  {
+    "id": "2d_ope_12.gim",
+    "en": "FAI",
+    "style": "operation_first",
+    "hash": "5c2c0061308a941efc353a31cf5b1ebbad45554e"
+  },
+  {
+    "id": "2d_ope_13.gim",
+    "en": "LED",
+    "style": "operation_last",
+    "hash": "393c83944ff842f40c29e0dc9e33127dc1de2df7"
+  },
+  {
+    "id": "2d_ope_25.gim",
+    "en": "DO",
+    "style": "operation_first",
+    "hash": "a8c3956a0353380b81965febbd956edecc5425eb"
+  },
+  {
+    "id": "2d_ope_26.gim",
+    "en": "NE",
+    "style": "operation_last",
+    "hash": "01960038d758c60517328d8e957d2c0f05b875ba"
+  },
+  {
+    "id": "2d_ope_32.gim",
+    "en": "Target in",
+    "style": "alert",
+    "hash": "9af807f4ba0aa46f35945af1ffe8d58b753bb2df"
+  },
+  {
+    "id": "2d_ope_34.gim",
+    "en": "Target seen",
+    "style": "alert",
+    "hash": "b85ef3fb99c64ef495f0cbeac8b4643c8080dab6"
+  },
+  {
+    "id": "2d_ope_36.gim",
+    "en": "Contact!",
+    "style": "alert",
+    "hash": "b5be56cf55033fb5023aef9df963198a89414df0"
+  },
+  {
+    "id": "2d_ope_38.gim",
+    "en": "Enemy seen",
+    "style": "alert",
+    "hash": "385f2349d72e9a360fa9b8e8a43c2ada94a3d001"
+  },
+  {
+    "id": "2d_ope_40.gim",
+    "en": "Ace in",
+    "style": "alert",
+    "hash": "d32af4dd09af7f9fc2529d43737294b180b1e424"
+  },
+  {
+    "id": "2d_ope_42.gim",
+    "en": "Lost",
+    "style": "alert",
+    "hash": "250c3369271c059a0a767b8518c208ec933b176b"
+  },
+  {
+    "id": "2d_ope_44.gim",
+    "en": "Escaped",
+    "style": "alert",
+    "hash": "f352c65e946dee708f93bab7cc1c8c58302a90ef"
+  },
+  {
+    "id": "2d_ope_46.gim",
+    "en": "Intrusion",
+    "style": "alert",
+    "hash": "a7b24ee6197d5f9791746b1c82fd5671dee351c6"
+  },
+  {
+    "id": "2d_ope_48.gim",
+    "en": "Time up",
+    "style": "alert",
+    "hash": "3df7ab5d6f6bb62eb9919ba77685938f3dfb44ff"
+  },
+  {
+    "id": "2d_ope_51.gim",
+    "en": "Defend",
+    "style": "alert",
+    "hash": "459e9a4ab70a0e9e70eb523f7d40ccb1b2200628"
+  },
+  {
+    "id": "2d_ope_53.gim",
+    "en": "Guard",
+    "style": "alert",
+    "hash": "9c4638a103ef8f79004d75eaba09772cc5d5533e"
+  },
+  {
+    "id": "2d_ope_55.gim",
+    "en": "Ally in",
+    "style": "alert",
+    "hash": "74bb475f965c248fdd0b004a63ec4d868cc8d9e2"
+  },
+  {
+    "id": "2d_ope_57.gim",
+    "en": "Ally seen",
+    "style": "alert",
+    "hash": "9884da72d6348e5d3102a3a97d134e3008fef98f"
+  },
+  {
+    "id": "2d_ope_60.gim",
+    "en": "Pickup",
+    "style": "alert",
+    "hash": "2d0f4e4ad262b4bc16635d68c5ca271a7ad4d20e"
+  },
+  {
+    "id": "2d_ope_62.gim",
+    "en": "Goal",
+    "style": "alert",
+    "hash": "aa71fd31a150a5bd7d90364142bb7d38cdbd9c8a"
+  },
+  {
+    "id": "2d_ope_65.gim",
+    "en": "Safe",
+    "style": "alert",
+    "hash": "0817f9e3f98e52e88d4f13f8c452b7805c87fefb"
+  },
+  {
+    "id": "2d_ope_67.gim",
+    "en": "Escaped",
+    "style": "alert",
+    "hash": "2609943613b448e211566a1462f4c335e2631b48"
+  },
+  {
+    "id": "2d_ope_69.gim",
+    "en": "Destroyed",
+    "style": "alert",
+    "hash": "5b105e9a4669882a39c2e403369751eaea26c08b"
+  },
+  {
+    "id": "2d_ope_71.gim",
+    "en": "Cleared",
+    "style": "alert",
+    "hash": "ae1ca2607ac8b38e8e6a906ddc0f928a0d789ccb"
+  },
+  {
+    "id": "2d_ope_73.gim",
+    "en": "Collected",
+    "style": "alert",
+    "hash": "0c1b73eab259a8282eb96a740d6ee1063fdb5728"
+  },
+  {
+    "id": "2d_ope_75.gim",
+    "en": "Arrived",
+    "style": "alert",
+    "hash": "c4b28dea605bad1d802b6e17d385dba9cceb5fa3"
+  },
+  {
+    "id": "2d_ope_77.gim",
+    "en": "Escaped",
+    "style": "alert",
+    "hash": "8f63b0620d3f3482fc5fa38eed6a75f5ca3c4245"
+  },
+  {
+    "id": "2d_ope_79.gim",
+    "en": "Ace seen",
+    "style": "alert",
+    "hash": "175eda234f56c1b495c10f41720455720f1b2242"
+  },
+  {
+    "id": "ts_mu_100.gim",
+    "en": "Ground Maneuvers",
+    "style": "drill_subtitle",
+    "hash": "c088f0588299b9e21a2cdfa072d90f63eab14da3"
+  },
+  {
+    "id": "ts_mu_110.gim",
+    "en": "Underwater Maneuvers",
+    "style": "drill_subtitle",
+    "hash": "74a032968774467aced7a99e7cd905b73d671da2"
+  },
+  {
+    "id": "ts_mu_120.gim",
+    "en": "Lunar Maneuvers",
+    "style": "drill_subtitle",
+    "hash": "4253b36c8de61fc2f86237160e967372e3049675"
+  },
+  {
+    "id": "ts_mu_130.gim",
+    "en": "Space Maneuvers",
+    "style": "drill_subtitle",
+    "hash": "29faa761252bacecd0c26ca4a24ba39ef12822db"
+  }
+]

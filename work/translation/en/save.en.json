@@ -1,0 +1,47 @@
+[
+  {
+    "id": "BOOT:211dcc",
+    "hash": "30964a0044398a7974db7e856a62824d5d2f5a15",
+    "en": "Gundam Battle Chronicle"
+  },
+  {
+    "id": "BOOT:211df4",
+    "hash": "fa029d28682b5001d4f7f2790bda039cf928a259",
+    "en": "Save Data"
+  },
+  {
+    "id": "BOOT:211e08",
+    "hash": "6f79e30172ac186e2b253bf2d6f21061ba91ae2e",
+    "en": "Gundam Battle Chronicle save data."
+  },
+  {
+    "id": "BOOT:211e48",
+    "hash": "7523cd4a4d08573f250ab5ee6aa0a7b2a18c3460",
+    "en": "No Memory Stick inserted. To save, insert a Memory Stick with at least "
+  },
+  {
+    "id": "BOOT:211ea4",
+    "hash": "b0240a73975920a7309d55d5a38ab65504bde259",
+    "en": " KB of free space."
+  },
+  {
+    "id": "BOOT:211ee0",
+    "hash": "ce875241aa52ef040fa73bdc0b0b3e806e4a5da1",
+    "en": "Not enough free space on the Memory Stick. To save, free up at least "
+  },
+  {
+    "id": "BOOT:211f54",
+    "hash": "b2560670a19dfdc8ed73c2632ca377e060a1c85d",
+    "en": " more KB."
+  },
+  {
+    "id": "BOOT:211f6c",
+    "hash": "329b32ed6b4a8611ae6d02528d762bc5becec60d",
+    "en": "Save complete."
+  },
+  {
+    "id": "BOOT:211f90",
+    "hash": "6e49e6530cbb8ac6a3ab7feab52771084da01a81",
+    "en": "No Memory Stick inserted."
+  }
+]

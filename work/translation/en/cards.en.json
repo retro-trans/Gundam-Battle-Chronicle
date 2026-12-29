@@ -1,0 +1,72 @@
+[
+  {
+    "id": "iwa01.gim",
+    "hash": "226789089d76b920f7ae5c5c5a08925b36a5bfd7",
+    "en": "Anne's Tactical Notes\n#Training\nLearn to pilot an MS and earn tuning points\nfor every unit in your roster.\n\n#Check your objectives\nStuck on a mission? Press START to see what\nyou need to do to win.\n\n#Keep trying\nYou earn tuning points even on a failed mission.\nReplay a cleared mission to find new surprises.\n\n#Special Attacks\nYou're invincible for a while during a Special\nAttack. Use one to escape a tight spot.\n@Anne Friberg",
+    "style": "card"
+  },
+  {
+    "id": "v_iwa01.gim",
+    "hash": "50fc5612c2d3274cb1cecd01d11a4c071f7ecf43",
+    "en": "Preview",
+    "style": {
+      "preview": "iwa01.gim"
+    }
+  },
+  {
+    "id": "iwa02.gim",
+    "hash": "f77b9c66e44cf3bccc8cfd54d38334354de07ff1",
+    "en": "Anne's Tactical Notes 2\n#Reset the camera\nWith no target locked, press Guard to face\nthe camera in the direction your MS is facing.\n\n#Choose a target\nUse the analog stick to cycle through turrets,\ncargo, tanks, aircraft and other targets.\n\n#Lead your shots\nUse predictive fire against hard-to-hit enemies.\n\n#Special gauge\nEach kill fills about 20% of the gauge.\nYou can store up to 200%.\n\n#Watch out for blast damage\nCannon blasts can hit you even on a near miss.\n@Anne Friberg",
+    "style": "card"
+  },
+  {
+    "id": "v_iwa02.gim",
+    "hash": "048f1063e7baa246828fa7ac032080809fecc6fb",
+    "en": "Preview",
+    "style": {
+      "preview": "iwa02.gim"
+    }
+  },
+  {
+    "id": "iwa03.gim",
+    "hash": "95a876325c69082e32e9298160a6ea739dce9c36",
+    "en": "Hua's Tactical Notes\n#Temporary invincibility\nSpecial Attacks, Hyper Mode and getting up after\na knockdown all give you a moment of invincibility.\n#These attacks bypass your guard\nMelee Special Attacks and Charge Melee\nHeat Rod (Gouf) and Heat Wire (Gouf Custom)\nScatter Beam Gun (Dom, Rick Dom, Char's Rick Dom)\nFlares (Ground Gundam, Galbaldy Beta)\nAdhesive Launcher (GM II, Gaplant, Byarlant)\nSea Serpent and Spider Web (Hambrabi)\nPlasma Leader (Val Walo)\nNuclear Bazooka (Physalis)\nG3 Gas (Zaku I)\nNet Gun (Ground GM)\n@Hua Blanchett",
+    "style": "card"
+  },
+  {
+    "id": "v_iwa03.gim",
+    "hash": "2b029435b5fc82c0d2b04edbf6d59e7477203908",
+    "en": "Preview",
+    "style": {
+      "preview": "iwa03.gim"
+    }
+  },
+  {
+    "id": "iwa04.gim",
+    "hash": "ce758d31b7537f2e37233c830e244f3215ce253f",
+    "en": "Hua's Tactical Notes 2\n#I-Fields\nProjectiles pass through an I-Field.\nBeam hits drain the I-Field gauge.\nOnce it's empty, beams take off HP.\n\n#Large mobile suits and mobile armors\nLarge units have high HP and many powerful\nattacks. Take care when you engage one.\n\n#Recommended combos\nGround Melee x3 > Dash Melee\nAir Melee > Ground Melee x2 > Special Attack\nCharge Boost Melee > Charge Shot\nGround Melee x2 > Charge Melee > Charge Boost Melee > Special Attack\n@Hua Blanchett",
+    "style": "card"
+  },
+  {
+    "id": "v_iwa04.gim",
+    "hash": "8caea343e815e2070924b13b74756cfc4bc79b43",
+    "en": "Preview",
+    "style": {
+      "preview": "iwa04.gim"
+    }
+  },
+  {
+    "id": "iwa05.gim",
+    "hash": "75589a65ad0dc7cb1d3970be426bb1acacf5302f",
+    "en": "Hua and Anne's Multiplayer Tips\n#Free Battle\nFight up to three friends. Put your best tuned\nmobile suits to the test and earn plenty of\ntuning points along the way.\n\n#Co-op Missions\nPlay every campaign mission with a friend.\nEven if you're new, you can help each other\nthrough tough missions and share the thrill\nof winning together.\n\n#Hyper Boss Battle\nThese powerful mobile suits can overwhelm\neven a well-tuned unit. Join forces with your\nfriends to take down the toughest enemies.\n@Hua and Anne",
+    "style": "card"
+  },
+  {
+    "id": "v_iwa05.gim",
+    "hash": "d0b681260edb20e675f2158b23e5a061a07ee073",
+    "en": "Preview",
+    "style": {
+      "preview": "iwa05.gim"
+    }
+  }
+]

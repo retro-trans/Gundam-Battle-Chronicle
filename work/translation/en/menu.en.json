@@ -1,0 +1,132 @@
+[
+  {
+    "id": "m2d_main_02.gim",
+    "en": "Campaign",
+    "style": "main_menu"
+  },
+  {
+    "id": "m2d_main_03.gim",
+    "en": "VS & Co-op",
+    "style": "main_menu"
+  },
+  {
+    "id": "m2d_main_04.gim",
+    "en": "Gallery",
+    "style": "main_menu"
+  },
+  {
+    "id": "m2d_main_05.gim",
+    "en": "Password",
+    "style": "main_menu"
+  },
+  {
+    "id": "m2d_main_06.gim",
+    "en": "Options",
+    "style": "main_menu"
+  },
+  {
+    "id": "m2d_main_07.gim",
+    "en": "New Game|Continue"
+  },
+  {
+    "id": "m2d_main_08.gim",
+    "en": "New Game"
+  },
+  {
+    "id": "m2d_main_09.gim",
+    "en": "Continue"
+  },
+  {
+    "id": "m2d_main_10.gim",
+    "en": "Solo Versus|Ad Hoc & Co-op"
+  },
+  {
+    "id": "m2d_main_11.gim",
+    "en": "Solo Versus"
+  },
+  {
+    "id": "m2d_main_12.gim",
+    "en": "Ad Hoc & Co-op"
+  },
+  {
+    "id": "m2d_main_13.gim",
+    "en": "Mobile Suits|Pilots|Wallpaper|Records|Museum"
+  },
+  {
+    "id": "m2d_main_14.gim",
+    "en": "Mobile Suits"
+  },
+  {
+    "id": "m2d_main_15.gim",
+    "en": "Pilots"
+  },
+  {
+    "id": "m2d_main_16.gim",
+    "en": "Wallpaper"
+  },
+  {
+    "id": "m2d_main_17.gim",
+    "en": "Records"
+  },
+  {
+    "id": "m2d_main_18.gim",
+    "en": "Museum"
+  },
+  {
+    "id": "m2d_chmak_02.gim",
+    "en": "Faction"
+  },
+  {
+    "id": "m2d_chmak_03.gim",
+    "en": "Type"
+  },
+  {
+    "id": "m2d_chmak_04.gim",
+    "en": "Pilot"
+  },
+  {
+    "id": "m2d_chmak_05.gim",
+    "en": "Name"
+  },
+  {
+    "id": "m2d_chmak_06.gim",
+    "en": "Operator"
+  },
+  {
+    "id": "m2d_chmak_07.gim",
+    "en": "Confirm"
+  },
+  {
+    "id": "m2d_chmak_08.gim",
+    "en": "Faction"
+  },
+  {
+    "id": "m2d_chmak_09.gim",
+    "en": "Type"
+  },
+  {
+    "id": "m2d_chmak_10.gim",
+    "en": "Pilot"
+  },
+  {
+    "id": "m2d_chmak_12.gim",
+    "en": "Name"
+  },
+  {
+    "id": "m2d_chmak_13.gim",
+    "en": "Operator"
+  },
+  {
+    "id": "m2d_chmak_14.gim",
+    "en": "Confirm"
+  },
+  {
+    "id": "m2d_main_01.gim",
+    "en": "Campaign|VS & Co-op|Gallery|Password|Options",
+    "style": "main_menu"
+  },
+  {
+    "id": "m2d_chmak_01.gim",
+    "en": "Faction|Type|Pilot|Name|Operator|Confirm"
+  }
+]

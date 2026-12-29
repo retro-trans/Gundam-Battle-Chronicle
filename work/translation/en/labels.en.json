@@ -1,0 +1,620 @@
+[
+  {
+    "id": "2d_tuto_00.gim",
+    "en": "Move",
+    "style": "tutorial",
+    "hash": "e89a31e71bcf30f56347781f1322da49f0f9eb5d"
+  },
+  {
+    "id": "2d_tuto_01.gim",
+    "en": "Step",
+    "style": "tutorial",
+    "hash": "d70daff707b607acff201769c34707da12dd28ea"
+  },
+  {
+    "id": "2d_tuto_02.gim",
+    "en": "Dash",
+    "style": "tutorial",
+    "hash": "8a208bc9bac3a0f6780dbb60bc9e9161b55339a0"
+  },
+  {
+    "id": "2d_tuto_03.gim",
+    "en": "Jump",
+    "style": "tutorial",
+    "hash": "a4c9a06664294aa28ae11b2e17dc3d7088442171"
+  },
+  {
+    "id": "2d_tuto_04.gim",
+    "en": "Air Step",
+    "style": "tutorial",
+    "hash": "e9f173a84828a72bff9cf23b1a39dae5a3ef0807"
+  },
+  {
+    "id": "2d_tuto_05.gim",
+    "en": "Air Dash",
+    "style": "tutorial",
+    "hash": "793a00fa6f3ad28945a3caf10c60473c9a80fa3e"
+  },
+  {
+    "id": "2d_tuto_06.gim",
+    "en": "Rise",
+    "style": "tutorial",
+    "hash": "590bf30bdd481c36d819373acfd6f744f4efbe6c"
+  },
+  {
+    "id": "2d_tuto_07.gim",
+    "en": "Descend",
+    "style": "tutorial",
+    "hash": "5058baf561f094160a9444294ee953ca4c2866eb"
+  },
+  {
+    "id": "2d_tuto_08.gim",
+    "en": "Thruster",
+    "style": "tutorial",
+    "hash": "e53bbb0c88948990b08296b528897c4f360d18fb"
+  },
+  {
+    "id": "2d_tuto_09.gim",
+    "en": "Lock-On",
+    "style": "tutorial",
+    "hash": "2a786d2509b93884820231416b324a5309452ebe"
+  },
+  {
+    "id": "2d_tuto_10.gim",
+    "en": "Main Weapon",
+    "style": "tutorial",
+    "hash": "296de6faf528f3504211fea0970dcf6717113b68"
+  },
+  {
+    "id": "2d_tuto_11.gim",
+    "en": "Swap Weapons",
+    "style": "tutorial",
+    "hash": "c2e841366262ea3f0e874ba4e8ef743999189120"
+  },
+  {
+    "id": "2d_tuto_12.gim",
+    "en": "Sub Weapon",
+    "style": "tutorial",
+    "hash": "2118aadddf4bfac0da0b6cf0189fd8524241e9b4"
+  },
+  {
+    "id": "2d_tuto_13.gim",
+    "en": "Melee",
+    "style": "tutorial",
+    "hash": "5173ab8f5ec160fe813de507fa3996dbe0c7100f"
+  },
+  {
+    "id": "2d_tuto_14.gim",
+    "en": "Air Melee",
+    "style": "tutorial",
+    "hash": "915604f6f2f99f0d10eeaaf4d123a18f9e1dd0f3"
+  },
+  {
+    "id": "2d_tuto_15.gim",
+    "en": "Dash Melee",
+    "style": "tutorial",
+    "hash": "bc8c578ef1c3299bbbd546efb7c6fdc85968627b"
+  },
+  {
+    "id": "2d_tuto_16.gim",
+    "en": "Follow-Up",
+    "style": "tutorial",
+    "hash": "f7544e1663729da3f31c89e980668c571a53177a"
+  },
+  {
+    "id": "2d_tuto_17.gim",
+    "en": "Dodge",
+    "style": "tutorial",
+    "hash": "ee1a215986c720bc073b7f417fbe0fdde38d9cee"
+  },
+  {
+    "id": "2d_tuto_18.gim",
+    "en": "Guard",
+    "style": "tutorial",
+    "hash": "79269c34d1c98ea87e487eb293869221655abbda"
+  },
+  {
+    "id": "2d_tuto_19.gim",
+    "en": "Carry Cargo",
+    "style": "tutorial",
+    "hash": "07e94099720cf3bdc3391187fca1d6d4710ef0c0"
+  },
+  {
+    "id": "2d_tuto_20.gim",
+    "en": "Destroy Cargo",
+    "style": "tutorial",
+    "hash": "3d8cc6d23624c35f8da3fa6635cd04bed3b5a179"
+  },
+  {
+    "id": "2d_tuto_21.gim",
+    "en": "SFS",
+    "style": "tutorial",
+    "hash": "78dedaecd80fd3bf2803154c6856d8b618fad74b"
+  },
+  {
+    "id": "2d_tuto_22.gim",
+    "en": "Flight SFS",
+    "style": "tutorial",
+    "hash": "0349eab7c71fe6ce67d4a78c88ebe397b747a68e"
+  },
+  {
+    "id": "2d_tuto_23.gim",
+    "en": "Cannon SFS",
+    "style": "tutorial",
+    "hash": "b127ce1c00aede96a0bd362e4fb7387b8c6b6042"
+  },
+  {
+    "id": "2d_tuto_24.gim",
+    "en": "Transform",
+    "style": "tutorial",
+    "hash": "81952fce344763aa1be74c481fc1629cd3850e5d"
+  },
+  {
+    "id": "2d_tuto_25.gim",
+    "en": "Auto Lead",
+    "style": "tutorial",
+    "hash": "1ad3150be5c198ffa6145b4051b1f867396d6f1e"
+  },
+  {
+    "id": "2d_tuto_26.gim",
+    "en": "Manual Lead",
+    "style": "tutorial",
+    "hash": "9c39ea6c0d0002e9e3708d8d6122bc503bfc6413"
+  },
+  {
+    "id": "2d_tuto_27.gim",
+    "en": "Aim Offset",
+    "style": "tutorial",
+    "hash": "47176fc598ad2b548299d8e8d985770905f95c0e"
+  },
+  {
+    "id": "2d_tuto_28.gim",
+    "en": "Charge Boost",
+    "style": "tutorial",
+    "hash": "f02104e858384c9c2bc8f04c147266fa5d53febb"
+  },
+  {
+    "id": "2d_tuto_29.gim",
+    "en": "Charge Shot",
+    "style": "tutorial",
+    "hash": "dd2d92271204c771db162c01bd3afc035bb58e79"
+  },
+  {
+    "id": "2d_tuto_30.gim",
+    "en": "Air Charge Shot",
+    "style": "tutorial",
+    "hash": "2658141e636d43df43035b37ba2370d0a23288ea"
+  },
+  {
+    "id": "2d_tuto_31.gim",
+    "en": "Charge Melee",
+    "style": "tutorial",
+    "hash": "0b3d3d121e2fc6163bf5ffde1b383379f7614a33"
+  },
+  {
+    "id": "2d_tuto_32.gim",
+    "en": "Air Charge Melee",
+    "style": "tutorial",
+    "hash": "08f9b19eabbb155b097b5c51e5b110cbd3ce632a"
+  },
+  {
+    "id": "2d_tuto_33.gim",
+    "en": "Boost Melee",
+    "style": "tutorial",
+    "hash": "7aa09237ddd50e39e18d37f915b7c0af784961e9"
+  },
+  {
+    "id": "2d_tuto_34.gim",
+    "en": "Special Attack",
+    "style": "tutorial",
+    "hash": "36fc1bed5efe59a9dc9f22868644a70edee62284"
+  },
+  {
+    "id": "2d_tuto_35.gim",
+    "en": "Air Special",
+    "style": "tutorial",
+    "hash": "143d59b0f8e526fdade91400585f7cc218d404ea"
+  },
+  {
+    "id": "2d_tuto_36.gim",
+    "en": "Hyper Mode",
+    "style": "tutorial",
+    "hash": "2b2f4edad48795d695f96498ee1190950bb525fe"
+  },
+  {
+    "id": "2d_tuto_37.gim",
+    "en": "Space Travel",
+    "style": "tutorial",
+    "hash": "3d6de8f839ac6934110f24dbdf70eb65e82e4e20"
+  },
+  {
+    "id": "2d_tuto_38.gim",
+    "en": "Space Combat",
+    "style": "tutorial",
+    "hash": "6f60d7cc4df07f8d3ea3bc57e7d2aee6e814ad1f"
+  },
+  {
+    "id": "2d_tuto_39.gim",
+    "en": "I-Field",
+    "style": "tutorial",
+    "hash": "cf10a00ba5922e4401ba4ade2986c17573af6522"
+  },
+  {
+    "id": "2d_tuto_40.gim",
+    "en": "Change Direction",
+    "style": "tutorial",
+    "hash": "7d4da31002bbdb92d981cbd90edf199dd3ce18fa"
+  },
+  {
+    "id": "2d_tuto_41.gim",
+    "en": "Multi-Jump",
+    "style": "tutorial",
+    "hash": "470f264f32292ba1295a6cef946bb7c2a2a2fbf0"
+  },
+  {
+    "id": "2d_tuto_42.gim",
+    "en": "Melee Cancel",
+    "style": "tutorial",
+    "hash": "ad67fa9462c63a9518f04367228b44f7b703e43e"
+  },
+  {
+    "id": "2d_tuto_43.gim",
+    "en": "Parry",
+    "style": "tutorial",
+    "hash": "f85480204aed2dde64b7c34d2a9f118d58ad2c54"
+  },
+  {
+    "id": "2d_tuto_44.gim",
+    "en": "Combo",
+    "style": "tutorial",
+    "hash": "6f7949537e208b36704f6b833cd439fc471fe6d0"
+  },
+  {
+    "id": "2d_ope_03.gim",
+    "en": "Move out!",
+    "style": "green",
+    "hash": "11dad0c65495032254dde7affa36991a9964da04"
+  },
+  {
+    "id": "2d_ope_08.gim",
+    "en": "Mission clear!",
+    "style": "green",
+    "hash": "21dff2e6d819714aa5131efcde41f8d1a1d88742"
+  },
+  {
+    "id": "2d_ope_11.gim",
+    "en": "Mission failed.",
+    "style": "green",
+    "hash": "3572efba86b83d29eb02ac21bd07ed68c4caf8b0"
+  },
+  {
+    "id": "2d_ope_24.gim",
+    "en": "Results",
+    "style": "green",
+    "hash": "9c520c657eb314456e9c0547e514e93a48343721"
+  },
+  {
+    "id": "2d_ope_28.gim",
+    "en": "SYSTEM ACTIVE|Pilot control transferred to EXAM.|High mobility mode engaged.",
+    "style": "exam",
+    "hash": "341230243cb5232903e00727206855930c991435"
+  },
+  {
+    "id": "2d_ope_31.gim",
+    "en": "TARGET APPEARS",
+    "style": "alert",
+    "hash": "b6ef7e03b71f57b81de92f825076b788d7e05b2f"
+  },
+  {
+    "id": "2d_ope_33.gim",
+    "en": "TARGET FOUND",
+    "style": "alert",
+    "hash": "18ef08640661e50c2acfb66d1e2c83e78da4e168"
+  },
+  {
+    "id": "2d_ope_35.gim",
+    "en": "ENEMY APPEARS",
+    "style": "alert",
+    "hash": "035353d0af4a923a6a310d2f7f8070b00aaac6b2"
+  },
+  {
+    "id": "2d_ope_37.gim",
+    "en": "ENEMY FOUND",
+    "style": "alert",
+    "hash": "bddcca9f2a955e93e307a887504916326a4c9178"
+  },
+  {
+    "id": "2d_ope_39.gim",
+    "en": "ENEMY ACE ARRIVES",
+    "style": "alert",
+    "hash": "d86ce8c5914a7be160e216cbec942631172f20d2"
+  },
+  {
+    "id": "2d_ope_41.gim",
+    "en": "ALLY DESTROYED",
+    "style": "alert",
+    "hash": "918166d18aa886ca34e757b54680e70f9ef1eb7a"
+  },
+  {
+    "id": "2d_ope_43.gim",
+    "en": "TARGET ESCAPED",
+    "style": "alert",
+    "hash": "3d92f9462a45346026914a17f9a774f3e546c053"
+  },
+  {
+    "id": "2d_ope_45.gim",
+    "en": "TARGET ENTERED",
+    "style": "alert",
+    "hash": "259e3bf13303d22c4db385e97ac0f290ebc3a168"
+  },
+  {
+    "id": "2d_ope_47.gim",
+    "en": "TIME UP",
+    "style": "alert",
+    "hash": "56ac27e14329a9d0345469d7f87425f0a07d392a"
+  },
+  {
+    "id": "2d_ope_50.gim",
+    "en": "ALLY ARRIVES",
+    "style": "alert",
+    "hash": "82c45cffb763d97f6ece2c4762c2aec739bcd82a"
+  },
+  {
+    "id": "2d_ope_52.gim",
+    "en": "ALLY FOUND",
+    "style": "alert",
+    "hash": "b7dad99bc5c9c959595c7e9e8f71faa300fa2b0c"
+  },
+  {
+    "id": "2d_ope_54.gim",
+    "en": "ALLIES ARRIVE",
+    "style": "alert",
+    "hash": "acd8d22df7a03d35f7a965d9b66d8926e18b4dff"
+  },
+  {
+    "id": "2d_ope_56.gim",
+    "en": "ALLIES FOUND",
+    "style": "alert",
+    "hash": "c5b613639559a0b1c9a5511fc163e3a02760c788"
+  },
+  {
+    "id": "2d_ope_59.gim",
+    "en": "COLLECT HERE",
+    "style": "alert",
+    "hash": "f7c3ab252435a1d8b562e58fdd9897efb479d70b"
+  },
+  {
+    "id": "2d_ope_61.gim",
+    "en": "REACH THIS POINT",
+    "style": "alert",
+    "hash": "d42a3b43075037892773cf28b83419944a54d438"
+  },
+  {
+    "id": "2d_ope_64.gim",
+    "en": "ALLY SAFE",
+    "style": "alert",
+    "hash": "7342b7bc6bcee2e30c71b422a4be9eed8c7a0dc6"
+  },
+  {
+    "id": "2d_ope_66.gim",
+    "en": "ALLY ESCAPED",
+    "style": "alert",
+    "hash": "1eb3939b6cfe69f30af3542f10ba1195d31b2efe"
+  },
+  {
+    "id": "2d_ope_68.gim",
+    "en": "TARGET DOWN",
+    "style": "alert",
+    "hash": "adad6ecb29befd4d25ad084fc4a686d703fcd1f5"
+  },
+  {
+    "id": "2d_ope_70.gim",
+    "en": "ENEMY DEFEATED",
+    "style": "alert",
+    "hash": "39df0e6e4861d9ef870403693416513b30ff278c"
+  },
+  {
+    "id": "2d_ope_72.gim",
+    "en": "CARGO SECURED",
+    "style": "alert",
+    "hash": "83fb230d4eeb4b212903331a6cbd0c9ff7342751"
+  },
+  {
+    "id": "2d_ope_74.gim",
+    "en": "GOAL REACHED",
+    "style": "alert",
+    "hash": "e42b8742a27be3d1c6511c8f30b5240892b7d33c"
+  },
+  {
+    "id": "2d_ope_76.gim",
+    "en": "LEFT BATTLE AREA",
+    "style": "alert",
+    "hash": "74d5526711221d315ff8f4e37d402c5656168275"
+  },
+  {
+    "id": "2d_ope_78.gim",
+    "en": "ENEMY ACE FOUND",
+    "style": "alert",
+    "hash": "f3bbe8fa7dd97d34050b47ae45559f41770673d4"
+  },
+  {
+    "id": "2d_cprzt_01.gim",
+    "en": "Time Bonus|HP Bonus|Extra Bonus",
+    "style": "result",
+    "hash": "bb51acfc31bfe7b44b80ade1d31097de2348d24c"
+  },
+  {
+    "id": "2d_cprzt_02.gim",
+    "en": "Skill Level",
+    "style": "result",
+    "hash": "5e9102e5d986422e806562f4078ab0bd12c3af92"
+  },
+  {
+    "id": "2d_cprzt_03.gim",
+    "en": "Kills",
+    "style": "result",
+    "hash": "f17175bdc1fa72f1916607ae20882ec0daeab420"
+  },
+  {
+    "id": "2d_cprzt_04.gim",
+    "en": "Total Score",
+    "style": "result",
+    "hash": "5f2f786c50ebdca4c52f1ddadcf7a042b8a6e332"
+  },
+  {
+    "id": "2d_cprzt_05.gim",
+    "en": "MS Tuning Points",
+    "style": "result",
+    "hash": "b4bccefac7c84703e6330e7537f445696a83c5b0"
+  },
+  {
+    "id": "2d_cprzt_11.gim",
+    "en": "MS Multiplier",
+    "style": "result",
+    "hash": "683d0695171356ab6be790fbca8e98f52ee840e8"
+  },
+  {
+    "id": "2d_warrcd_03.gim",
+    "en": "Kill List",
+    "style": "result",
+    "hash": "5fff17809289f9dae1011ab1bbae3b0a985736ab"
+  },
+  {
+    "id": "2d_warrcd_05.gim",
+    "en": "Mission List",
+    "style": "result",
+    "hash": "eb8c4cd37a426e30ddf336278ae1381b9942dd6f"
+  },
+  {
+    "id": "2d_warrcd_07.gim",
+    "en": "MS Battle",
+    "style": "result",
+    "hash": "ed60dfc52be517e53f015c06067dc247ee6c038e"
+  },
+  {
+    "id": "2d_warrcd_08.gim",
+    "en": "Co-op",
+    "style": "result",
+    "hash": "adc4ad9c68ee96f973d048d80e9a07c61d28a184"
+  },
+  {
+    "id": "2d_warrcd_13.gim",
+    "en": "R",
+    "style": "outlined",
+    "hash": "33818932caba5e8e0770051e6379250ceb251654"
+  },
+  {
+    "id": "2d_warrcd_17.gim",
+    "en": "S",
+    "style": "outlined",
+    "hash": "5c49816ab7e773412c7e859cbc6c237162766e84"
+  },
+  {
+    "id": "2d_warrcd_18.gim",
+    "en": "T",
+    "style": "outlined",
+    "hash": "ac40971ac70a62b49f51ea39932f245123e30c94"
+  },
+  {
+    "id": "2d_vsrs_02.gim",
+    "en": "Points",
+    "style": "result",
+    "hash": "7df20381c7fbd1de2c70ca38e16eedaec10d4dc4"
+  },
+  {
+    "id": "2d_vsrs_03.gim",
+    "en": "Deaths",
+    "style": "result",
+    "hash": "8f1d77d60346643958508fda7937dde1c75528c9"
+  },
+  {
+    "id": "2d_vsrs_04.gim",
+    "en": "Score",
+    "style": "result",
+    "hash": "3f3158c9b93618da19c7258154bd2c0a30597e71"
+  },
+  {
+    "id": "2d_vsrs_05.gim",
+    "en": "Falls",
+    "style": "result",
+    "hash": "7c50476c4a08e114309d42dc8037d58ced45f328"
+  },
+  {
+    "id": "2d_vsrs_06.gim",
+    "en": "Survival",
+    "style": "result",
+    "hash": "1069e36d08d88419553a94402adb095f5733713b"
+  },
+  {
+    "id": "2d_vsrs_07.gim",
+    "en": "Kills",
+    "style": "result",
+    "hash": "0e3ba91f9d2a6e897d4efc7fd94e3a3e929e8889"
+  },
+  {
+    "id": "2d_vsrs_08.gim",
+    "en": "MS Tuning Points",
+    "style": "result",
+    "hash": "6eeacdba09d8a385203cc0aaf265f420389950d1"
+  },
+  {
+    "id": "2d_setng_26.gim",
+    "en": "AUTO",
+    "style": "auto",
+    "hash": "8f276083f3121980ab5bb19fca511e3c2ff9ed3d"
+  },
+  {
+    "id": "2d_setng_27.gim",
+    "en": "AUTO",
+    "style": "auto",
+    "hash": "ccda8d4b28bcda077da5730c3b0290729135763a"
+  },
+  {
+    "id": "2d_setng_28.gim",
+    "en": "AUTO",
+    "style": "auto",
+    "hash": "09f2d5c3bcb944f1f7c17fc32eb410989520c77d"
+  },
+  {
+    "id": "m2d_vsrm_14.gim",
+    "en": "JOIN",
+    "style": "green",
+    "hash": "846d70496fb39073c97c27cdb3e49d2c2df6a8b6"
+  },
+  {
+    "id": "2d_vs_08.gim",
+    "en": "READY",
+    "style": "green",
+    "hash": "31395e1d0e5107022c9412f5830dc6753f6eca5e"
+  },
+  {
+    "id": "2d_vs_43.gim",
+    "en": "SORTIE",
+    "style": "white",
+    "hash": "26c428ff140026ddb463b35ddb7cbc9b167f448b"
+  },
+  {
+    "id": "2d_cprzt_09.gim",
+    "en": "OK",
+    "style": "stamp",
+    "hash": "f2ced6db096f5238d4060f0b8a97fda99d95a0eb"
+  },
+  {
+    "id": "2d_cprzt_10.gim",
+    "en": "NO",
+    "style": "stamp",
+    "hash": "9cef9ec7ab9a3b06197c49b66655172805fa86d0"
+  },
+  {
+    "id": "2d_msnslct_46.gim",
+    "en": "OK",
+    "style": "stamp",
+    "hash": "439933d83f5d6fa3d2e62f5e9ba754f03c986fde"
+  },
+  {
+    "id": "2d_msnslct_47.gim",
+    "en": "NO",
+    "style": "stamp",
+    "hash": "97da2cb8a25efd2684e9e27f2385d6845fda3f28"
+  }
+]

@@ -1,0 +1,248 @@
+[
+  {
+    "id": "mm32.gim",
+    "en": "AUTO",
+    "style": "auto",
+    "hash": "acff053f706e4d5ecbeb4f53845266e88ebaaaf1"
+  },
+  {
+    "id": "area01.gim",
+    "en": "OUT OF BOUNDS|WARNING|RETURN TO THE BATTLE AREA",
+    "style": "boundary",
+    "hash": "eecded17a2bce0456ebbc3f62b172b33ad25f0a0"
+  },
+  {
+    "id": "gp03.gim",
+    "en": "Kills|Losses|Clear Rate|%|Rating",
+    "style": "stats",
+    "hash": "6f9038b0d5f90dca373c6e0d4121e3bf59a29842"
+  },
+  {
+    "id": "gp04.gim",
+    "en": "Kill List",
+    "style": null,
+    "hash": "ca528df544b001607f1ad295d328c5683282123b"
+  },
+  {
+    "id": "gp05.gim",
+    "en": "Missions",
+    "style": null,
+    "hash": "6be1448c73f602611e19038ad440d12ee4920853"
+  },
+  {
+    "id": "gp06.gim",
+    "en": "Op",
+    "style": null,
+    "hash": "fe3177edcc547265dc794ac5c085b1c1a13830ae"
+  },
+  {
+    "id": "gp07.gim",
+    "en": "Score|Time|Rank",
+    "style": "stats",
+    "hash": "30ad28cf76a8aa3f5d25f6463e267cb6354cfd42"
+  },
+  {
+    "id": "gp08.gim",
+    "en": "MS Battles|Win Rate|Co-op Games|Success Rate",
+    "style": "stats",
+    "hash": "faf6de5fe8bab548cd439ae1a456699c7b56a03d"
+  },
+  {
+    "id": "gp09.gim",
+    "en": "Kills|Losses|Kills|Losses",
+    "style": "stats",
+    "hash": "a81b41f04b13e9faabf889a6778c96088ce490f1"
+  },
+  {
+    "id": "gp10.gim",
+    "en": "W|L|W|L",
+    "style": "stats",
+    "hash": "6a7549b926858abdf1b50bf03b783529820c8549"
+  },
+  {
+    "id": "gp11.gim",
+    "en": "Draw|Rank||Rank",
+    "style": "stats",
+    "hash": "b9dd708fa0b29836f4898e49393b012f92975ab9"
+  },
+  {
+    "id": "gm_efsf05.gim",
+    "en": "EFSF Ending",
+    "style": null,
+    "hash": "6bfcdf4b8acca6d4db46643152d02c4bffef3ea3"
+  },
+  {
+    "id": "gm_tita01.gim",
+    "en": "Gryps - Titans",
+    "style": null,
+    "hash": "c227f3b350854cff673936410bcbbcf44d5879dd"
+  },
+  {
+    "id": "gm_zeon05.gim",
+    "en": "Zeon Ending",
+    "style": null,
+    "hash": "19fd3d37400c4cacaeb3d46c47da086aa0a25759"
+  },
+  {
+    "id": "gm_aeug01.gim",
+    "en": "Gryps - AEUG",
+    "style": null,
+    "hash": "6d4b0b3bf09999198260d2a819bc99bc14e7a212"
+  },
+  {
+    "id": "gm_op01.gim",
+    "en": "Tutorial 1",
+    "style": null,
+    "hash": "1c19707032faae119f3b48a30924da51dba3a5bb"
+  },
+  {
+    "id": "gm_op02.gim",
+    "en": "Tutorial 2",
+    "style": null,
+    "hash": "bb8b689cc0136ab19f1569215419c20ab816cdb4"
+  },
+  {
+    "id": "gm_tita02.gim",
+    "en": "Titans Epilogue",
+    "style": null,
+    "hash": "e45387ee8110749e78b1a4814433b6e4ac8272e3"
+  },
+  {
+    "id": "gm_efsf04.gim",
+    "en": "A Baoa Qu Raid",
+    "style": null,
+    "hash": "c341a9180a78ed6410a74f60d90bf200a45c8261"
+  },
+  {
+    "id": "gm_zeon04.gim",
+    "en": "A Baoa Qu Defense",
+    "style": null,
+    "hash": "0cb2881b1409b7ee2c031e8ab6390609e2c5bea7"
+  },
+  {
+    "id": "gm01.gim",
+    "en": "Mission Log",
+    "style": null,
+    "hash": "aa05d7d3e41310c25b7fe2ab1ff7346426407b21"
+  },
+  {
+    "id": "gm_aeug02.gim",
+    "en": "AEUG Epilogue",
+    "style": null,
+    "hash": "d25f824a02de8191168b2d095097d7a49d065eb3"
+  },
+  {
+    "id": "gbgm03.gim",
+    "en": "Gundam in Peril",
+    "style": null,
+    "hash": "78d9dc016af6c481f3ebc73bdb0190574dfe55ad"
+  },
+  {
+    "id": "gbgm30.gim",
+    "en": "Half Moon Love",
+    "style": null,
+    "hash": "00e33b2060d90d39f70647491d83248268921281"
+  },
+  {
+    "id": "gm00.gim",
+    "en": "Totals",
+    "style": null,
+    "hash": "c631a1820a4426a0cedc7b18f57195eee1ea6f09"
+  },
+  {
+    "id": "gm02.gim",
+    "en": "MS Log",
+    "style": null,
+    "hash": "9fab30dc9022f50ff374337b301f59d55588fd77"
+  },
+  {
+    "id": "gm03.gim",
+    "en": "VS Log",
+    "style": null,
+    "hash": "6f1317a70f8417a04ccc72a30d4e972c553328b3"
+  },
+  {
+    "id": "gm_efsf02.gim",
+    "en": "Jaburo Defense",
+    "style": null,
+    "hash": "822e8f089b3b0344fb619621db886b0ca09ea6e1"
+  },
+  {
+    "id": "gm_zeon02.gim",
+    "en": "Jaburo Raid",
+    "style": null,
+    "hash": "1ad49b03ad5c611639cc1289672fc9b9d3d94859"
+  },
+  {
+    "id": "gbgm02.gim",
+    "en": "Char's Charge",
+    "style": null,
+    "hash": "e1902923aa072aadf2d9efab3b8be54353bee601"
+  },
+  {
+    "id": "gbgm07.gim",
+    "en": "Storm Glow",
+    "style": null,
+    "hash": "87f66177ec449b5a257ecafb4069d2e35165297b"
+  },
+  {
+    "id": "gm_ed.gim",
+    "en": "Credits",
+    "style": null,
+    "hash": "8892dbf4cd18ac0c749fbc4f344bfffa6fda05ad"
+  },
+  {
+    "id": "gm_efsf03.gim",
+    "en": "Solomon Raid",
+    "style": null,
+    "hash": "ed0cbf19b3c4ceced4e7c1fbe55579c9a07047d5"
+  },
+  {
+    "id": "gm_zeon01.gim",
+    "en": "Odessa Defense",
+    "style": null,
+    "hash": "9f2ce1daf68eaa0916c4f2c277f05a2a157e0ad1"
+  },
+  {
+    "id": "gm_zeon03.gim",
+    "en": "Hold Solomon",
+    "style": null,
+    "hash": "6e4f7cea31b4dc567318b655c52b89112db90164"
+  },
+  {
+    "id": "gbgm05.gim",
+    "en": "Fear of War",
+    "style": null,
+    "hash": "98493abd1852a7287216989271391d717dda0bbf"
+  },
+  {
+    "id": "gm_efsf01.gim",
+    "en": "Odessa Op",
+    "style": null,
+    "hash": "87f87116f0b61c47f64ec5e545008ada27ef71bc"
+  },
+  {
+    "id": "gbgm29.gim",
+    "en": "Hot Escape",
+    "style": null,
+    "hash": "d0738d1735103b19c9f1c3311628796226548854"
+  },
+  {
+    "id": "gbgm04.gim",
+    "en": "Slumber",
+    "style": null,
+    "hash": "f924ab09deb28a42d238ce9b54cdb6ae668273d5"
+  },
+  {
+    "id": "gbgm08.gim",
+    "en": "False Sky",
+    "style": null,
+    "hash": "eada944bc43c12f6dc93c04a3975845ac37ae7cd"
+  },
+  {
+    "id": "gbgm28.gim",
+    "en": "Fleet",
+    "style": null,
+    "hash": "b927579948cb7687ade05fa1365cff908cdca752"
+  }
+]

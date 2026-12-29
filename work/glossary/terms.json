@@ -1,0 +1,1724 @@
+[
+  {
+    "jp": "カミーユ・ビダン",
+    "en": "Kamille Bidan",
+    "context": "Mission display name",
+    "status": "provisional",
+    "reference": "https://en.wikipedia.org/wiki/Mobile_Suit_Zeta_Gundam"
+  },
+  {
+    "jp": "カクリコン・カクーラー",
+    "en": "Kacricon Cacooler",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ジェリド・メサ",
+    "en": "Jerid Messa",
+    "context": "Mission display name",
+    "status": "provisional",
+    "reference": "https://en.wikipedia.org/wiki/Mobile_Suit_Zeta_Gundam"
+  },
+  {
+    "jp": "ブライト・ノア",
+    "en": "Bright Noa",
+    "context": "Mission display name",
+    "status": "provisional",
+    "reference": "https://en.wikipedia.org/wiki/Mobile_Suit_Zeta_Gundam"
+  },
+  {
+    "jp": "パプテマス・シロッコ",
+    "en": "Paptimus Scirocco",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "クワトロ・バジーナ",
+    "en": "Quattro Bajeena",
+    "context": "Mission display name",
+    "status": "provisional",
+    "reference": "https://en.wikipedia.org/wiki/Mobile_Suit_Zeta_Gundam"
+  },
+  {
+    "jp": "エディ",
+    "en": "Eddie",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ライラ・ミラ・ライラ",
+    "en": "Lila Milla Rira",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ボスニア",
+    "en": "Bosnia",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "アムロ・レイ",
+    "en": "Amuro Ray",
+    "context": "Mission display name",
+    "status": "provisional",
+    "reference": "https://en.wikipedia.org/wiki/Mobile_Suit_Zeta_Gundam"
+  },
+  {
+    "jp": "ロザミア・バダム",
+    "en": "Rosamia Badam",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ブラン・ブルターク",
+    "en": "Buran Blutarch",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ハヤト・コバヤシ",
+    "en": "Hayato Kobayashi",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "スードリ",
+    "en": "Sudori",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "フォウ・ムラサメ",
+    "en": "Four Murasame",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "アポリー・ベイ",
+    "en": "Apolly Bay",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "マウアー・ファラオ",
+    "en": "Mouar Pharaoh",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "エマ・シーン",
+    "en": "Emma Sheen",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "アドル・ゼノ",
+    "en": "Adol Zeno",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ガディ・キンゼー",
+    "en": "Gady Kinsey",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ヤザン・ゲーブル",
+    "en": "Yazan Gable",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ハマーン・カーン",
+    "en": "Haman Karn",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ダンケル・クーパー",
+    "en": "Dunkel Cooper",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ラムサス・ハサ",
+    "en": "Ramsus Hasa",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ゲーツ・キャパ",
+    "en": "Gates Capa",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "アジス・アジバ",
+    "en": "Aziz Aziba",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "通信施設",
+    "en": "Comms Facility",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "レコア・ロンド",
+    "en": "Reccoa Londe",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "サラ・ザビアロフ",
+    "en": "Sarah Zabiarov",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "キャメル",
+    "en": "Camel",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "トクメル",
+    "en": "Tokmel",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "スワメル",
+    "en": "Swamel",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ジャマイカン・ダニンガン",
+    "en": "Jamaican Daninghan",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "バスク・オム",
+    "en": "Bask Om",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "キマイラ",
+    "en": "Chimera",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "プリムス",
+    "en": "Primus",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "レムル",
+    "en": "Lemur",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ケルゲレン",
+    "en": "Kerguelen",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "アナベル・ガトー",
+    "en": "Anavel Gato",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "シーマ・ガラハウ",
+    "en": "Cima Garahau",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ワイアット",
+    "en": "Wyatt",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "デトローフ・コッセル",
+    "en": "Detroaf Cossel",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ヴィリィ・グラードル",
+    "en": "Willy Gradle",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "コジマ",
+    "en": "Kojima",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "マチルダ・アジャン",
+    "en": "Matilda Ajan",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "エイパー・シナプス",
+    "en": "Eiphar Synapse",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "シャア・アズナブル",
+    "en": "Char Aznable",
+    "context": "Mission display name",
+    "status": "provisional",
+    "reference": "https://en.wikipedia.org/wiki/Mobile_Suit_Zeta_Gundam"
+  },
+  {
+    "jp": "フラナガン・ブーン",
+    "en": "Flanagan Boone",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ドライゼ",
+    "en": "Dreyse",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ドズル・ザビ",
+    "en": "Dozle Zabi",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ジュドー・アーシタ",
+    "en": "Judau Ashta",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "プルツー",
+    "en": "Ple Two",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "コウ・ウラキ",
+    "en": "Kou Uraki",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "集積所",
+    "en": "Depot",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "荷物",
+    "en": "Cargo",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "アイナ・サハリン",
+    "en": "Aina Sahalin",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ケリィ・レズナー",
+    "en": "Kelly Layzner",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ラバン・カークス",
+    "en": "Laban Kirkus",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "サウス・バニング",
+    "en": "South Burning",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "チャック・キース",
+    "en": "Chuck Keith",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "エリオット・レム",
+    "en": "Elliot Rem",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ベルナルド・モンシア",
+    "en": "Bernard Monsha",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ユイリン",
+    "en": "Yuilin",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ナッシュビル",
+    "en": "Nashville",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "チャップ・アデル",
+    "en": "Chap Adel",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "アルファ・Ａ・ベイト",
+    "en": "Alpha A. Bate",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "マドラス",
+    "en": "Madras",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "モンテレイ",
+    "en": "Monterey",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ダウン",
+    "en": "Down",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ステファン・ヘボン",
+    "en": "Stefan Hebon",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ヴィッシュ・ドナヒュー",
+    "en": "Visch Donahue",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "エルラン",
+    "en": "Elran",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ガルマ・ザビ",
+    "en": "Garma Zabi",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ガイア",
+    "en": "Gaia",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "オルテガ",
+    "en": "Ortega",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "マッシュ",
+    "en": "Mash",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "リュウ・ホセイ",
+    "en": "Ryu Jose",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ランバ・ラル",
+    "en": "Ramba Ral",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "クラウレ・ハモン",
+    "en": "Crowley Hamon",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "アカハナ",
+    "en": "Akahana",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ボラスキニフ",
+    "en": "Borasquiniv",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ノルディット・バウアー",
+    "en": "Nordit Bauer",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "キリー・ギャレット",
+    "en": "Killy Garrett",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ヘルムート・ルッツ",
+    "en": "Helmut Lutz",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ロイ・グリンウッド",
+    "en": "Roy Greenwood",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "イアン・グレーデン",
+    "en": "Ian Graden",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ケン・ビーダーシュタット",
+    "en": "Ken Bederstadt",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ニムバス・シュターゼン",
+    "en": "Nimbus Schterzen",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "トップ",
+    "en": "Topp",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "アス",
+    "en": "Arth",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "デル",
+    "en": "Dell",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ノリス・パッカード",
+    "en": "Norris Packard",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ギニアス・サハリン",
+    "en": "Ginias Sahalin",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "アンディ・ストロース",
+    "en": "Andy Strauss",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ガブリエル・ラミレス・ガルシア",
+    "en": "Gabriel Ramirez Garcia",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ミハイル・カミンスキー",
+    "en": "Mikhail Kaminsky",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ハーディ・シュタイナー",
+    "en": "Hardy Steiner",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ドレン",
+    "en": "Dren",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "マサヤ・ナカガワ",
+    "en": "Masaya Nakagawa",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "フランシィ",
+    "en": "Francie",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "シン・マツナガ",
+    "en": "Shin Matsunaga",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "コンスコン",
+    "en": "Conscon",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "トクワン",
+    "en": "Tokwan",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "デミトリー",
+    "en": "Demitri",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ジョニー・ライデン",
+    "en": "Johnny Ridden",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "スレッガー・ロウ",
+    "en": "Sleggar Law",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "シャリア・ブル",
+    "en": "Challia Bull",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ララァ・スン",
+    "en": "Lalah Sune",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "クリスチーナ・マッケンジー",
+    "en": "Christina Mackenzie",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "バーナード・ワイズマン",
+    "en": "Bernard Wiseman",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ユウ・カジマ",
+    "en": "Yu Kajima",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ギレン・ザビ",
+    "en": "Gihren Zabi",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ギャビー・ハザード",
+    "en": "Gabby Hazard",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "クスコ・アル",
+    "en": "Kusco Al",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ブレニフ・オグス",
+    "en": "Breniff Oguz",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "トーマス・クルツ",
+    "en": "Thomas Kurtz",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ジェラルド・サカイ",
+    "en": "Gerald Sakai",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "エリック・マンスフィールド",
+    "en": "Eric Mansfield",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ロバート・ギリアム",
+    "en": "Robert Gilliam",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "シャルロッテ・ヘープナー",
+    "en": "Charlotte Hepner",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ニッキ・ロベルト",
+    "en": "Nikki Roberto",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ゲラート・シュマイザー",
+    "en": "Gerhart Schmeisser",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ゲイリー",
+    "en": "Gary",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "タッケン",
+    "en": "Takken",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "アダムスキー",
+    "en": "Adamski",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ボブ",
+    "en": "Bob",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ノイエン・ビッター",
+    "en": "Neuen Bitter",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "クルト",
+    "en": "Kurt",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "タイマー",
+    "en": "Taimar",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "カリウス・オットー",
+    "en": "Karius Otto",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "エギーユ・デラーズ",
+    "en": "Aiguille Delaz",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ディック・アレン",
+    "en": "Dick Allen",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "セイラ・マス",
+    "en": "Sayla Mass",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "エルピー・プル",
+    "en": "Elpeo Ple",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "グレミー＆プルツー",
+    "en": "Glemy & Ple Two",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ロブ",
+    "en": "Rob",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "サリー",
+    "en": "Sally",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "マイク",
+    "en": "Mike",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "シロー・アマダ",
+    "en": "Shiro Amada",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "カレン・ジョシュワ",
+    "en": "Karen Joshua",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "テリー・サンダースＪｒ",
+    "en": "Terry Sanders Jr.",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "マット・ヒーリィ",
+    "en": "Matt Healy",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "アニッシュ・ロフマン",
+    "en": "Anish Lofman",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ラリー・ラドリー",
+    "en": "Larry Radley",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ジェイク・ガンス",
+    "en": "Jake Guns",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ガースキー・ジノビエフ",
+    "en": "Garsky Zinoviev",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "マスター・ピース・レイヤー",
+    "en": "Master P. Rayer",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "レオン・リーフェイ",
+    "en": "Leon Rifai",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "マクシミリアン・バーガー",
+    "en": "Maximilian Berger",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "フィリップ・ヒューズ",
+    "en": "Philip Hughes",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "サマナ・フュリス",
+    "en": "Samana Fulis",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "マット・オースティン",
+    "en": "Matt Austin",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "リィ・スワガー",
+    "en": "Lee Swaggard",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ソフィ・フラン",
+    "en": "Sophie Fran",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "マニング",
+    "en": "Manning",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ル・ローア",
+    "en": "Le Roar",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "サンドラ",
+    "en": "Sandra",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "レンチェフ",
+    "en": "Rentscheff",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "アコース",
+    "en": "Acous",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ギーン",
+    "en": "Geen",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "サイラス・ロック",
+    "en": "Cyrus Lock",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "カーミック・ロム",
+    "en": "Karmic Rom",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "デニム",
+    "en": "Denim",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ジーン",
+    "en": "Gene",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "カイ・シデン",
+    "en": "Kai Shiden",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "イーサン・ライヤー",
+    "en": "Ethan Ryer",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "イセリナ・エッシェンバッハ",
+    "en": "Icelina Eschonbach",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "グレニス・エスコット",
+    "en": "Glenys Escott",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "シムス・アル・バハロフ",
+    "en": "Simus Al Baharov",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ガデム",
+    "en": "Gadem",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "コーカ・ラサ",
+    "en": "Coca Rasa",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "カラハ",
+    "en": "Kalaha",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ゴダール",
+    "en": "Godard",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "マ・クベ",
+    "en": "M'Quve",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "倉西編集長",
+    "en": "Editor Kuranishi",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ワッケイン",
+    "en": "Wakkein",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "リード",
+    "en": "Reed",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "パオロ・カシアス",
+    "en": "Paolo Cassius",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "キシリア・ザビ",
+    "en": "Kycilia Zabi",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "チャン・ヤー",
+    "en": "Chan Ya",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ルース・カッセル",
+    "en": "Luce Kassel",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "フォルド・ロムフェロー",
+    "en": "Ford Romfellow",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "エイガー",
+    "en": "Agar",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "キャスバル・レム・ダイクン",
+    "en": "Casval Rem Deikun",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "イーノ・アッバーブ",
+    "en": "Iino Abbav",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "おっさんアッガイ",
+    "en": "Old Man Acguy",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "よっぱらいアッガイ",
+    "en": "Drunk Acguy",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "美少女アッガイ",
+    "en": "Pretty Girl Acguy",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "学生アッガイ",
+    "en": "Student Acguy",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "お買い物アッガイ",
+    "en": "Shopper Acguy",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "おばちゃんアッガイ",
+    "en": "Auntie Acguy",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "Ｇ党アッガイ",
+    "en": "Giants Fan Acguy",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "定食屋アッガイ",
+    "en": "Diner Acguy",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ひょっこりアッガイ",
+    "en": "Peeking Acguy",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "夏の日のアッガイ",
+    "en": "Summer Acguy",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "アッガイたん",
+    "en": "Little Acguy",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "十字架目玉",
+    "en": "Cross-Eye",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ブタ鼻",
+    "en": "Pig Nose",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "スカート付き",
+    "en": "Skirted One",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "副隊長",
+    "en": "Deputy Leader",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "隊長",
+    "en": "Captain",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "新人",
+    "en": "Rookie",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "司令",
+    "en": "Commander",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "旧ザク爺さん",
+    "en": "Old Man Zaku I",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ロクのザクレロ",
+    "en": "Roku's Zakrello",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "真の隊長",
+    "en": "True Captain",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "バサラ佐藤",
+    "en": "Basara Sato",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ジャスト野島",
+    "en": "Just Nojima",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "リプ斉トン",
+    "en": "Lip Saiton",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "メタボ池田",
+    "en": "Metabo Ikeda",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "レオナ海老原",
+    "en": "Leona Ebihara",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "メガネ絨毯",
+    "en": "Glasses Carpet",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "佐治キクオ",
+    "en": "Kikuo Saji",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "本間ウララ",
+    "en": "Urara Honma",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "デイリー松尾",
+    "en": "Daily Matsuo",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ゴジラ太田",
+    "en": "Godzilla Ota",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ふじのっち",
+    "en": "Fujinocchi",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "酒井Ｋ太",
+    "en": "K-ta Sakai",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "毛利名人",
+    "en": "Master Mori",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "イズミロボ・ササ",
+    "en": "Izumi Robo Sasa",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "世界三大三代川",
+    "en": "Top Three Miyokawa",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "高月堂",
+    "en": "Takatsukido",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "負け犬童",
+    "en": "Underdog Kid",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ウワーマン",
+    "en": "Uwaman",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "サンフランシス小山",
+    "en": "San Francis Koyama",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "河田スガシ",
+    "en": "Sugashi Kawada",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "メルヘン須藤",
+    "en": "Fairy Tale Sudo",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "フランソワ林",
+    "en": "Francois Hayashi",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "サマァズ後藤",
+    "en": "Summers Goto",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "山本ペンキ",
+    "en": "Paint Yamamoto",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "闇川",
+    "en": "Yamikawa",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "吉池マリア",
+    "en": "Maria Yoshiike",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "カミカゼ長田",
+    "en": "Kamikaze Nagata",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "バカタール加藤",
+    "en": "Bakataru Kato",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "浜村通信",
+    "en": "Hamamura Tsushin",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ククルス・ドアン",
+    "en": "Cucuruz Doan",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ロベルト",
+    "en": "Roberto",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ヘンケン・ベッケナー",
+    "en": "Henken Bekkener",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ファ・ユイリィ",
+    "en": "Fa Yuiry",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "演習用標的",
+    "en": "Training Target",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "集積所Ａ",
+    "en": "Depot A",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "集積所Ｂ",
+    "en": "Depot B",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "集積所Ｃ",
+    "en": "Depot C",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "集積所Ｄ",
+    "en": "Depot D",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "カラ",
+    "en": "Kara",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ソラマ",
+    "en": "Sorama",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ボティ",
+    "en": "Boty",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ゴップ",
+    "en": "Gopp",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ジョブ・ジョン",
+    "en": "Job John",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "テキサン・ディミトリー",
+    "en": "Texan Dimitri",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ウッディ・マルデン",
+    "en": "Woody Malden",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "マクファティ・ティアンム",
+    "en": "Mafaty Tianem",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ギャリー・ロジャース",
+    "en": "Gary Rogers",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "フランシス・バックマイヤー",
+    "en": "Francis Backmeyer",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "テネス・Ａ・ユング",
+    "en": "Tenneth A. Jung",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "マレット・サンギーヌ",
+    "en": "Mallet Sanguine",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "キルスティン・ロンバート",
+    "en": "Kirsten Lombard",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ロン・コウ",
+    "en": "Ron Kou",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "リド・ウォルフ",
+    "en": "Lydo Wolf",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "ハインツ・ベア",
+    "en": "Heinz Baer",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "デン・バザーク",
+    "en": "Den Bazark",
+    "context": "Mission display name",
+    "status": "provisional"
+  },
+  {
+    "jp": "エゥーゴ",
+    "en": "AEUG",
+    "context": "Campaign or training",
+    "reference": "https://en.wikipedia.org/wiki/Mobile_Suit_Zeta_Gundam"
+  },
+  {
+    "jp": "ティターンズ",
+    "en": "Titans",
+    "context": "Campaign or training",
+    "reference": "https://en.wikipedia.org/wiki/Mobile_Suit_Zeta_Gundam"
+  },
+  {
+    "jp": "地球連邦軍",
+    "en": "Earth Federation Forces",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "ジオン公国",
+    "en": "Principality of Zeon",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "グリーンノア",
+    "en": "Green Noa",
+    "context": "Campaign or training",
+    "reference": "https://en.wikipedia.org/wiki/Mobile_Suit_Zeta_Gundam"
+  },
+  {
+    "jp": "アーガマ",
+    "en": "Argama",
+    "context": "Campaign or training",
+    "reference": "https://en.wikipedia.org/wiki/Mobile_Suit_Zeta_Gundam"
+  },
+  {
+    "jp": "ハイザック",
+    "en": "Hizack",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "ジャブロー",
+    "en": "Jaburo",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "アウドムラ",
+    "en": "Audhumla",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "ミノフスキー粒子",
+    "en": "Minovsky particles",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "モビルスーツ",
+    "en": "mobile suit",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "Ｉフィールド",
+    "en": "I-field",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "スラスター",
+    "en": "thrusters",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "スペシャルアタック",
+    "en": "Special Attack",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "ハイパーモード",
+    "en": "Hyper Mode",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "チャージブースト",
+    "en": "Charge Boost",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "ガンダムＭｋ－Ⅱ",
+    "en": "Gundam Mk-II",
+    "context": "Campaign or training",
+    "reference": "https://en.wikipedia.org/wiki/Mobile_Suit_Zeta_Gundam"
+  },
+  {
+    "jp": "Ｚガンダム",
+    "en": "Zeta Gundam",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "主兵装",
+    "en": "Primary Weapon",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "副兵装",
+    "en": "Secondary Weapon",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "格闘",
+    "en": "Melee",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "回避",
+    "en": "Dodge",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "ロックオン",
+    "en": "Lock On",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "ステップ",
+    "en": "Step",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  },
+  {
+    "jp": "ダッシュ",
+    "en": "Dash",
+    "context": "Campaign or training",
+    "reference": "ULJS-00122"
+  }
+]
