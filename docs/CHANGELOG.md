@@ -2,6 +2,11 @@
 
 All 0.1.x builds below are local tests. Each xdelta was decoded against the original disc and compared with the built ISO.
 
+## 0.8.0 - 2026-12-29
+- First English release for the Japanese PSP disc ULJS-00122 v1.02. The rebuilt ISO matches 0.1.27 byte for byte.
+- Verified 5,449 translated records and tested the main menu, pilot creation, campaign save loading and mission selection in muted headless PPSSPP.
+- Registered the disc for Retro Trans Automatic. The full patch produces a 575,457,280-byte ISO with SHA-256 `f18e76c119dc4906d79b15656063895ad3152b533dc90acac5134253f7a289f1`.
+
 ## 0.1.27 - 2026-12-29
 - Centered the five main menu labels on the 29-pixel row spacing, accounting for the outline, shadow and selected artwork.
 - Centered the six campaign menu labels within the visible button faces. Checked every selection in headless PPSSPP.

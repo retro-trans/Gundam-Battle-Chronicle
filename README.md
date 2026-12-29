@@ -8,24 +8,24 @@ Join the [Retro Trans Discord](https://discord.gg/nZBZfTDfCP) to help proofread 
 
 ## Play it
 
-The first patch is still in testing. There is no downloadable release yet. You can build **0.1.27** locally with the tools in this repository. It covers menus, campaign briefings, battle dialogue, training, unit and weapon names, gallery captions and the end credits.
+The [English patch v0.8.0](https://github.com/retro-trans/Gundam-Battle-Chronicle/releases/tag/v0.8.0) covers menus, campaign briefings, battle dialogue, training, unit and weapon names, gallery captions and the end credits.
 
 ### Apply
 
-Use your own uncompressed ISO. The builder checks the original SHA-1 before making changes.
+In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), open **Automatic**, refresh the catalog and select your original uncompressed ISO. Choose **Latest** and save the result to a new ISO. Back up your saves first.
 
-| Disc | Original ISO size | Original ISO SHA-1 | Local patch |
+| Disc | Original ISO size | Original ISO SHA-256 | Full patch |
 | --- | ---: | --- | --- |
-| Japan, ULJS-00122 v1.02 | 572,686,336 bytes | `a5fa1488329f3692af689f55ef8fbaef08259d2e` | `GBC-en-0.1.27.xdelta` |
+| Japan, ULJS-00122 v1.02 | 572,686,336 bytes | `c0f83e00e52c2c4e830410cb32a71783b8d7aae605e5abd5ebb2c2f98ad4e4a9` | [GBC-en-0.8.0.xdelta](https://github.com/retro-trans/Gundam-Battle-Chronicle/releases/download/v0.8.0/GBC-en-0.8.0.xdelta) |
 
-After [building the patch](docs/translation.md), run this from the repository root to apply it to a separate file.
+For manual patching, download the full patch and check it against `SHA256SUMS.txt` from the release. Run xdelta3 in the directory containing the original ISO and patch.
 
 ```powershell
-xdelta3 -d -s "work/output/Gundam Battle Chronicle (Japan).iso" "work/output/GBC-en-0.1.27.xdelta" "GBC-en-0.1.27.iso"
-Get-FileHash -Algorithm SHA1 GBC-en-0.1.27.iso
+xdelta3 -d -s "Gundam Battle Chronicle (Japan).iso" GBC-en-0.8.0.xdelta GBC-en-0.8.0.iso
+Get-FileHash -Algorithm SHA256 GBC-en-0.8.0.iso
 ```
 
-The reference test ISO is 575,457,280 bytes with SHA-1 `0dd327e0f0de4f23e36d424eee075e2b95c92475`. The patch tool also checks each new delta against the ISO built on your machine.
+The English ISO is 575,457,280 bytes with SHA-256 `f18e76c119dc4906d79b15656063895ad3152b533dc90acac5134253f7a289f1`.
 
 Load the patched ISO in PPSSPP. Use in-game saves between builds because emulator snapshots restore the previous executable. The [compatibility notes](docs/coverage.md#psp-compatibility) explain the changes that need physical PSP testing.
 
@@ -83,8 +83,8 @@ The [coverage notes](docs/coverage.md) link to the character and pilot reference
 
 ## Status
 
-Build 0.1.27 verifies **5,449 translated records**, including 416 briefing lines, 826 battle and training lines and 618 graphics. The original Japanese branding remains on the title and wallpapers. Some Pilot Viewer captions are fragments because the portraits obscure parts of the original text.
+Build 0.8.0 verifies **5,449 translated records**, including 416 briefing lines, 826 battle and training lines and 618 graphics. The original Japanese branding remains on the title and wallpapers. Some Pilot Viewer captions are fragments because the portraits obscure parts of the original text.
 
-The headless PPSSPP playtest cleared Twilight Islands, Belfast in the Rain and Desert Lightning on 0.1.21. The 0.1.27 retest checked every main and campaign menu selection. Later routes, alternate dialogue and provisional names still need proofreading. Multiplayer, campaign endings and physical PSP compatibility remain untested.
+The headless PPSSPP playtest cleared Twilight Islands, Belfast in the Rain and Desert Lightning on 0.1.21. The 0.1.27 retest checked every main and campaign menu selection. Version 0.8.0 reached pilot creation and loaded a campaign save. Later routes, alternate dialogue and provisional names still need proofreading. Multiplayer, campaign endings and physical PSP compatibility remain untested.
 
 See the [changelog](docs/CHANGELOG.md) for individual fixes.

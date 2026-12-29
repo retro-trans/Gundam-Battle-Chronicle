@@ -1,6 +1,6 @@
-# Gundam Battle Chronicle English 0.1.27
+# Gundam Battle Chronicle English 0.8.0
 
-Local test build for the Japanese PSP disc ULJS-00122, revision 1.02. The input ISO is 572,686,336 bytes with SHA-1 `a5fa1488329f3692af689f55ef8fbaef08259d2e`. The build checks the hash before making changes.
+First release for the Japanese PSP disc ULJS-00122, revision 1.02. The input ISO is 572,686,336 bytes with SHA-1 `a5fa1488329f3692af689f55ef8fbaef08259d2e`. The build checks the hash before making changes.
 
 The current ISO is 575,457,280 bytes with SHA-1 `0dd327e0f0de4f23e36d424eee075e2b95c92475`. The patch verification tool decodes the delta against the original and checks the output hash against the build. See the changelog for the current hash.
 
@@ -33,7 +33,7 @@ The sampled frames in `work/ui/m_title.png` show English unit specifications. Th
 
 ## Playtesting
 
-The headless playtest of 0.1.21 and retests on 0.1.22 through 0.1.27 are documented in `work/playtests/gbc-20261229-01/report.md`.
+The 0.8.0 release matches the verified 0.1.27 ISO. A fresh headless PPSSPP session reached the main menu and pilot creation. A separate session loaded a copy of a Federation save and reached the mission list and campaign menu. The local playtest report covers 0.1.21 and retests through 0.1.27.
 
 The gallery test opened all five English strategy cards in 0.1.19. In 0.1.21 the Pilot Viewer showed the Amuro and Gaia panels, the wallpaper gallery displayed the corrected Set Clear thumbnail, and all five cards opened successfully. The remaining panels were checked in the decoded GIM previews. The campaign event and three music titles were checked in the rebuilt ISO. No campaign save was available at the event or with the corresponding music unlocked. Headless PPSSPP intermittently returned black frames or a null-address exception during startup. A fresh launch reached the gallery. The cause of the intermittent failure remains unconfirmed.
 

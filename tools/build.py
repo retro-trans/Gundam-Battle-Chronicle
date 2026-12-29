@@ -10,7 +10,7 @@ import credits
 import json
 import sys
 
-VERSION = "0.1.27"
+VERSION = "0.8.0"
 TARGET = WORK / "output" / f"GBC-en-{VERSION}.iso"
 
 

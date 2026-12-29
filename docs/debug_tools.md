@@ -7,9 +7,9 @@ Run commands from the project root in PowerShell with 64-bit Python 3.11 and Pil
 Use the software renderer for windowless tests. Audio callbacks discard all samples. The frontend uses its own save directory under `work/emulator/headless/save`. The following sequence uses the existing test save in slot 1 and selects the first Federation mission.
 
 ```powershell
-python tools/headless.py work/output/GBC-en-0.1.27.iso 1445 start 100 start 120 circle 60 right 25 circle 90 circle 310 r 100 circle 80 '@map' circle 200 '@briefing' cross 140 circle 70 '@equipment' circle 60 '@tuning'
-python tools/headless.py work/output/GBC-en-0.1.27.iso 1445 start 100 start 120 down 40 down 40 circle 80 down 40 circle 160 '@amuro' right 70 '@gaia'
-python tools/headless.py work/output/GBC-en-0.1.27.iso 1445 start 100 start 120 down 40 down 40 circle 80 down 40 down 40 circle 180 '@wallpapers' down 45 circle 110 '@ann' cross 70 down 60 circle 120 '@ann2'
+python tools/headless.py work/output/GBC-en-0.8.0.iso 1445 start 100 start 120 circle 60 right 25 circle 90 circle 310 r 100 circle 80 '@map' circle 200 '@briefing' cross 140 circle 70 '@equipment' circle 60 '@tuning'
+python tools/headless.py work/output/GBC-en-0.8.0.iso 1445 start 100 start 120 down 40 down 40 circle 80 down 40 circle 160 '@amuro' right 70 '@gaia'
+python tools/headless.py work/output/GBC-en-0.8.0.iso 1445 start 100 start 120 down 40 down 40 circle 80 down 40 down 40 circle 180 '@wallpapers' down 45 circle 110 '@ann' cross 70 down 60 circle 120 '@ann2'
 ```
 
 A number advances that many emulated frames. A button press lasts eight frames by default, followed by six released frames. Use `up:30` for a longer press. Quote `'@name'` to capture the current frame to a timestamped PNG in `work/ui`. Use `save=name` and `load=name` for snapshots in `work/emulator/states`. Use a fresh boot with an in-game save after changing builds since a snapshot also restores old executable memory. The early black captures tagged v0111setup, v0111tune and v0111tune2 came from a failed navigation attempt. The subsequent v0111setupA, v0111equipA and v0111tuneA captures show the intended screens.
@@ -21,7 +21,7 @@ For scripted inspection, import `Headless` from `tools/headless.py` with `tools`
 The optional fallback uses PPSSPP Windows 1.20.4 with websockets, psutil and pywin32. It launches a local copy with audio disabled and volume set to zero. The debugger listens on loopback port 54222 by default. Set `GBC_DEBUG_PORT` to change it. The desktop session has a separate memory stick.
 
 ```powershell
-python tools/debug.py start work/output/GBC-en-0.1.27.iso
+python tools/debug.py start work/output/GBC-en-0.8.0.iso
 python tools/debug.py game.status
 python tools/debug.py press start
 python tools/debug.py shot menu
